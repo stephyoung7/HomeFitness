@@ -1,7 +1,7 @@
 {
   "name": "SpineSafe Lift",
   "short_name": "SpineSafe",
-  "description": "C5-C7 & L5 safe 4-day Home & Apartment Gym workout tracker with offline support.",
+  "description": "C5-C7 & L5 safe 4-day Home, Apartment Gym, and 100% Bodyweight workout tracker with offline support.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -16,5 +16,5 @@
       "purpose": "any maskable"
     }
   ],
-  "version": "2.1"
+  "version": "2.2"
 }

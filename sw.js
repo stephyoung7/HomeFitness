@@ -1,4 +1,4 @@
-const CACHE_NAME = 'spinesafe-lift-v2.1';
+const CACHE_NAME = 'spinesafe-lift-v2.2';
 const ASSETS = [
   './',
   './index.html',
@@ -29,8 +29,8 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for HTML so GitHub edits appear immediately when online,
-  // with instant fallback to cached index.html when offline in the apartment gym.
+  // Network-first for HTML so GitHub updates arrive immediately when online,
+  // with instant fallback to cached index.html when offline.
   if (event.request.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/')) {
     event.respondWith(
       fetch(event.request)
