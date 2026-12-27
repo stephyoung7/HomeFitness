@@ -1,0 +1,20 @@
+{
+  "name": "SpineSafe Lift",
+  "short_name": "SpineSafe",
+  "description": "C5-C7 & L5 safe 4-day Home & Apartment Gym workout tracker with offline support.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "version": "2.1"
+}
