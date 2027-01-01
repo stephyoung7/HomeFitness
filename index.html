@@ -52,12 +52,6 @@
     padding-bottom: calc(90px + var(--safe-bottom));
     transition: padding-bottom 0.2s ease;
   }
-  body.in-session {
-    padding-top: 0;
-  }
-  body.in-session .app {
-    padding-top: 0;
-  }
   body.has-rest-bar {
     padding-bottom: calc(164px + var(--safe-bottom));
   }
@@ -124,10 +118,10 @@
   .btn-block { width: 100%; }
 
   .btn-icon {
-    width: 38px; height: 38px; padding: 0; border-radius: 10px;
+    width: 32px; height: 32px; padding: 0; border-radius: 9px;
     background: var(--surface-2); border: 1px solid var(--border); color: var(--text-muted);
     display: inline-flex; align-items: center; justify-content: center;
-    flex-shrink: 0; text-decoration: none; font-size: 15px;
+    flex-shrink: 0; text-decoration: none; font-size: 14px;
   }
   .btn-icon:active { transform: scale(0.94); }
   .btn-icon.active { background: var(--blue-bg); color: var(--blue); border-color: rgba(56, 189, 248, 0.45); }
@@ -165,9 +159,8 @@
 
   .session-bar {
     position: sticky; top: 0; z-index: 30;
-    background: rgba(11, 15, 23, 0.96); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-    border-bottom: 1px solid var(--border); margin: 0 -12px 12px -12px;
-    padding: calc(10px + var(--safe-top)) 12px 10px 12px;
+    background: rgba(11, 15, 23, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border); margin: -12px -12px 12px -12px; padding: 10px 12px;
   }
   .session-bar-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .session-info { min-width: 0; flex: 1; }
@@ -216,19 +209,17 @@
   .reorder-name { font-size: 14px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .reorder-sub { font-size: 11px; color: var(--text-muted); margin-top: 1px; }
   .reorder-arrows { display: flex; gap: 4px; flex-shrink: 0; }
-  .reorder-arrows .btn-icon { width: 38px; height: 38px; font-size: 14px; }
+  .reorder-arrows .btn-icon { width: 30px; height: 30px; font-size: 13px; }
 
   /* Exercise Card */
   .ex-card {
     background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
     padding: 11px 10px; margin-bottom: 10px; width: 100%; overflow: hidden;
   }
-  .ex-card.ss-a { border-left: 3px solid var(--accent); }
-  .ex-card.ss-b { border-left: 3px solid var(--blue); }
-  .ex-card.bw-ss-a { border-left: 3px solid var(--amber); }
-  .ex-card.bw-ss-b { border-left: 3px solid var(--accent); }
-  .ex-card.ss-join-bottom { margin-bottom: 6px; border-bottom-left-radius: 6px; border-bottom-right-radius: 6px; }
-  .ex-card.ss-join-top { border-top-left-radius: 6px; border-top-right-radius: 6px; }
+  .ex-card.ss-a { border-left: 3px solid var(--accent); margin-bottom: 6px; border-bottom-left-radius: 6px; border-bottom-right-radius: 6px; }
+  .ex-card.ss-b { border-left: 3px solid var(--blue); border-top-left-radius: 6px; border-top-right-radius: 6px; }
+  .ex-card.bw-ss-a { border-left: 3px solid var(--amber); margin-bottom: 6px; border-bottom-left-radius: 6px; border-bottom-right-radius: 6px; }
+  .ex-card.bw-ss-b { border-left: 3px solid var(--accent); border-top-left-radius: 6px; border-top-right-radius: 6px; }
 
   /* Auto-Collapsed Completed Exercise Card */
   .ex-card.collapsed-done {
@@ -256,8 +247,8 @@
   }
   .swap-bar-text { color: var(--text-muted); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .swap-btn {
-    padding: 7px 11px; min-height: 34px; border-radius: 8px; background: var(--blue-bg); color: var(--blue);
-    border: 1px solid rgba(56, 189, 248, 0.32); font-size: 12px; font-weight: 700;
+    padding: 3px 8px; border-radius: 7px; background: var(--blue-bg); color: var(--blue);
+    border: 1px solid rgba(56, 189, 248, 0.32); font-size: 11px; font-weight: 700;
     white-space: nowrap; flex-shrink: 0;
   }
 
@@ -288,7 +279,7 @@
   /* Mobile-safe set grid — 16px inputs prevent iOS Safari zoom; ticks NEVER clip */
   .set-header, .set-row {
     display: grid;
-    grid-template-columns: 24px minmax(46px, 1fr) 56px 50px 40px 42px;
+    grid-template-columns: 24px minmax(42px, 1fr) 54px 48px 38px 36px;
     gap: 5px;
     align-items: center;
     width: 100%;
@@ -310,7 +301,7 @@
   .set-row.done .set-num { background: var(--accent-bg); color: var(--accent); }
   .set-prev { font-size: 11px; color: var(--text-dim); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
   .set-input {
-    width: 100%; min-width: 0; height: 42px; border-radius: 9px;
+    width: 100%; min-width: 0; height: 36px; border-radius: 8px;
     border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
     text-align: center; font-size: 16px; font-weight: 700; font-variant-numeric: tabular-nums;
     padding: 0 2px;
@@ -319,10 +310,10 @@
   .set-input:focus { border-color: var(--blue); outline: none; background: var(--surface-3); }
   .set-row.done .set-input { border-color: rgba(16, 185, 129, 0.35); }
   .tick-btn {
-    width: 42px; height: 42px; border-radius: 10px; background: var(--surface-2);
+    width: 36px; height: 36px; border-radius: 9px; background: var(--surface-2);
     border: 1px solid var(--border-strong); color: var(--text-muted);
     display: inline-flex; align-items: center; justify-content: center;
-    font-size: 17px; font-weight: 800; padding: 0;
+    font-size: 16px; font-weight: 800; padding: 0;
   }
   .tick-btn.done { background: var(--accent); border-color: var(--accent); color: #052e1c; }
 
@@ -336,18 +327,16 @@
   }
   .note-input:focus { border-color: var(--blue); outline: none; }
 
-  /* Floating Numeric Keyboard Done Bar (VisualViewport-anchored above iOS keyboard) */
+  /* Floating Numeric Keyboard Done Bar */
   .kbd-bar {
-    position: fixed; left: 50%; transform: translateX(-50%);
-    bottom: calc(12px + var(--safe-bottom)); top: auto; right: auto;
-    width: calc(100% - 24px); max-width: 496px;
-    z-index: 80; display: none; align-items: center; justify-content: space-between; gap: 8px;
+    position: fixed; top: calc(10px + var(--safe-top)); right: 12px;
+    z-index: 80; display: none; align-items: center; gap: 8px;
     background: #172338; border: 1px solid var(--blue);
-    border-radius: 12px; padding: 7px 10px 7px 14px;
+    border-radius: 999px; padding: 5px 6px 5px 12px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
   }
   .kbd-bar.visible { display: flex; }
-  .kbd-bar span { font-size: 12px; font-weight: 600; color: var(--text-muted); }
+  .kbd-bar span { font-size: 11.5px; font-weight: 600; color: var(--text-muted); }
 
   /* Floating Rest Timer (with persistent overtime state) */
   .rest-bar {
@@ -390,7 +379,6 @@
   .modal-backdrop {
     position: fixed; inset: 0; z-index: 60; background: rgba(2, 6, 23, 0.78);
     backdrop-filter: blur(4px); display: none; align-items: flex-end; justify-content: center; padding: 12px;
-    overscroll-behavior: contain; touch-action: none;
   }
   .modal-backdrop.open { display: flex; }
   .modal-backdrop.high-z { z-index: 75; }
@@ -398,7 +386,6 @@
     width: 100%; max-width: 496px; max-height: 88vh; overflow-y: auto;
     background: var(--surface); border: 1px solid var(--border-strong);
     border-radius: 18px; padding: 16px; margin-bottom: var(--safe-bottom);
-    overscroll-behavior: contain; -webkit-overflow-scrolling: touch; touch-action: pan-y;
   }
   .modal h3 { margin: 0 0 4px 0; font-size: 17px; }
 
@@ -442,10 +429,8 @@
   .hist-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; cursor: pointer; }
   .hist-detail { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); font-size: 12.5px; }
   .hist-edit-ex { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 9px; margin-bottom: 10px; }
-  .hist-edit-row { display: grid; grid-template-columns: 26px 1fr 1fr 1fr 38px; gap: 5px; align-items: center; margin-top: 6px; }
-  .hist-edit-row input { height: 38px; font-size: 16px; padding: 0 4px; text-align: center; border-radius: 8px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-weight: 700; min-width: 0; width: 100%; }
-  .chart-legend { display: flex; gap: 14px; align-items: center; justify-content: flex-end; font-size: 11px; color: var(--text-muted); margin-top: 6px; }
-  .chart-legend-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+  .hist-edit-row { display: grid; grid-template-columns: 28px 1fr 1fr 1fr 28px; gap: 5px; align-items: center; margin-top: 5px; }
+  .hist-edit-row input { height: 34px; font-size: 15px; padding: 0 4px; text-align: center; border-radius: 7px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); font-weight: 700; min-width: 0; width: 100%; }
 
   .filter-tabs { display: flex; gap: 5px; margin-bottom: 10px; }
   .filter-tab { flex: 1; padding: 7px 5px; border-radius: 9px; background: var(--surface-2); color: var(--text-muted); font-size: 11.5px; font-weight: 700; border: 1px solid var(--border); white-space: nowrap; }
@@ -483,7 +468,7 @@
       </div>
     </div>
     <div style="display:flex;align-items:center;gap:6px;">
-      <button class="btn-icon" id="btnTestAlarm" title="Cycle Timer Sound (Music-Safe / Loud / Mute)">🔊</button>
+      <button class="btn-icon" id="btnTestAlarm" title="Test Loud Timer Alert" style="width:30px;height:30px;font-size:13px;">🔊</button>
       <span class="offline-pill" id="offlineBadge">Online</span>
     </div>
   </div>
@@ -532,7 +517,6 @@
     <div id="workout-active" class="hidden">
       <div class="session-bar">
         <div class="session-bar-top">
-          <button class="btn-icon" id="btnMinimizeSession" title="Minimize to Home">←</button>
           <div class="session-info">
             <h2 id="activeTitle">Day 1: Upper A</h2>
             <div class="session-sub">
@@ -543,7 +527,7 @@
           </div>
           <div style="display:flex;gap:5px;align-items:center;flex-shrink:0;">
             <button class="btn-icon" id="btnToggleReorder" title="Rearrange Exercise Order">⇅</button>
-            <button class="btn-icon" id="btnSessionSound" title="Cycle Timer Sound (Music-Safe / Loud / Mute)">🔊</button>
+            <button class="btn-icon" id="btnSessionSound" title="Toggle Loud Timer Alert">🔊</button>
             <button class="btn btn-primary btn-sm" id="btnFinish">Finish</button>
           </div>
         </div>
@@ -806,7 +790,7 @@
 <script>
 const WARMUPS = {"upper": [{"id": "wu_u1", "text": "Chin Tucks & Gentle Thoracic Openers — 10 slow reps (lengthens C5-C7 without extension)"}, {"id": "wu_u2", "text": "Wall Slides / Scapular Depressions — 10 reps (keeps upper traps relaxed)"}, {"id": "wu_u3", "text": "Light Band Pull-Aparts (or Light Cable Face Pull) — 15 reps (activates rear delts)"}, {"id": "wu_u4", "text": "2 Ramp-Up Sets on Exercise 1 — 50% × 8 reps, 75% × 4 reps"}], "upper_bw": [{"id": "wu_ub1", "text": "Chin Tucks & Gentle Thoracic Openers — 10 slow reps (lengthens C5-C7 without extension)"}, {"id": "wu_ub2", "text": "Wall Slides / Scapular Depressions — 10 slow reps (keeps upper traps relaxed)"}, {"id": "wu_ub3", "text": "Scapular Push-Ups (on Knees or Wall) — 12 slow reps (primes serratus & shoulders)"}, {"id": "wu_ub4", "text": "1–2 Easy Warm-Up Sets on Exercise 1 — 6–8 crisp reps well short of fatigue"}], "lower": [{"id": "wu_l1", "text": "Mid-Range Cat-Camel — 8 slow reps (lubricates spine; avoid end-range L5 flexion)"}, {"id": "wu_l2", "text": "Bodyweight Low Glute Bridges — 12 reps (ribs tucked, glutes firing)"}, {"id": "wu_l3", "text": "Slow Dead Bug March — 6/side (locks in neutral L5 bracing)"}, {"id": "wu_l4", "text": "2 Ramp-Up Sets on Exercise 1 — Bodyweight/50% × 8 reps, 75% × 4 reps"}]};
 const BASE_EXERCISES = {"home_sa_floor_press": {"id": "home_sa_floor_press", "name": "Single-Arm DB Floor Press", "env": "home", "category": "DB", "muscles": "Chest / Triceps", "equip": "Up to 20 kg DB", "defaultSets": 4, "repRange": "8-15 / side", "defaultReps": 12, "defaultKg": 20, "rest": 75, "partials": false, "cues": "Lie supine, knees bent, feet flat (keeps L5 neutral), head resting on floor/thin towel. Elbows ~45° from torso; press smoothly without shrugging.", "video": "https://www.youtube.com/watch?v=NubSSALIqsU"}, "home_banded_floor_press": {"id": "home_banded_floor_press", "name": "Banded Floor Press", "env": "home", "category": "Band", "muscles": "Chest / Triceps", "equip": "Loop Band (+ Light DBs opt)", "defaultSets": 4, "repRange": "10-20", "defaultReps": 15, "defaultKg": 0, "rest": 75, "partials": false, "cues": "Loop band across upper back while lying supine, knees bent, head flat. Full spine support; pause 1s at bottom before pressing.", "video": "https://www.youtube.com/watch?v=h1uU13KkCXw"}, "gym_chest_press_machine": {"id": "gym_chest_press_machine", "name": "Seated Chest Press Machine", "env": "gym", "category": "Machine", "muscles": "Chest / Triceps", "equip": "Chest Press Machine", "defaultSets": 4, "repRange": "8-12", "defaultReps": 10, "defaultKg": 40, "rest": 120, "partials": true, "cues": "Align handles with mid-chest. Keep head back against pad (C5-C7 neutral), shoulders depressed, feet flat, natural L5 contact. Add 3-5 bottom-half lengthened partials on your last set.", "video": "https://www.youtube.com/watch?v=OSlru1O2j1I"}, "gym_flat_db_press": {"id": "gym_flat_db_press", "name": "Flat DB Bench Press", "env": "gym", "category": "DB", "muscles": "Chest / Triceps", "equip": "Flat Bench + 2×DB (≤20 kg)", "defaultSets": 4, "repRange": "8-14", "defaultReps": 12, "defaultKg": 18, "rest": 120, "partials": false, "cues": "Head flat on bench, ribs down (zero excessive L5 arch), feet planted. Lower elbows ~45° to deep stretch; stop short of banging DBs at top.", "video": "https://www.youtube.com/watch?v=o7TvO377OqA"}, "home_3pt_lat_row": {"id": "home_3pt_lat_row", "name": "3-Point Supported Single-Arm DB Row (Lats)", "env": "home", "category": "DB", "muscles": "Lats / Mid-Back", "equip": "Up to 20 kg DB + Chair", "defaultSets": 4, "repRange": "10-15 / side", "defaultReps": 12, "defaultKg": 20, "rest": 75, "partials": true, "cues": "Brace free hand firmly on sturdy chair/couch to offload L5. Spine flat, eyes straight down at floor (C5-C7 neutral). Drive elbow tucked toward hip.", "video": "https://www.youtube.com/watch?v=ucDBHimY6oI"}, "home_banded_3pt_row": {"id": "home_banded_3pt_row", "name": "Banded 3-Point Single-Arm Row", "env": "home", "category": "Band", "muscles": "Lats / Mid-Back", "equip": "Heavy Loop Band (+ DB opt)", "defaultSets": 4, "repRange": "12-18 / side", "defaultReps": 15, "defaultKg": 10, "rest": 75, "partials": false, "cues": "Stand on loop band with front foot, free hand braced on chair. Neutral neck looking straight down; row toward hip with shoulder depressed.", "video": "https://www.youtube.com/watch?v=ucDBHimY6oI"}, "gym_seated_row_machine": {"id": "gym_seated_row_machine", "name": "Seated Row Machine (Strict Upright)", "env": "gym", "category": "Machine", "muscles": "Lats / Mid-Back", "equip": "Seated Row Machine", "defaultSets": 4, "repRange": "10-14", "defaultReps": 12, "defaultKg": 40, "rest": 120, "partials": false, "cues": "L5 ALERT (no chest support): Sit tall on sit bones with soft knees and braced abs. Never slump forward at the stretch or lean back past vertical. Elbows tucked, chin neutral. Tap Swap to Chest-Supported DB Row anytime L5 feels tight.", "video": "https://www.youtube.com/watch?v=HoWHac5nbLo"}, "gym_cs_incline_lat_row": {"id": "gym_cs_incline_lat_row", "name": "Chest-Supported Incline DB Row (Lats)", "env": "gym", "category": "DB", "muscles": "Lats / Mid-Back", "equip": "30° Bench + 2×DB (≤20 kg)", "defaultSets": 4, "repRange": "10-15", "defaultReps": 12, "defaultKg": 16, "rest": 120, "partials": true, "cues": "Lie chest-down on 30° bench — completely offloads L5! Gaze down toward floor ahead of bench (C5-C7 neutral), pull elbows back toward hips with shoulders depressed.", "video": "https://www.youtube.com/watch?v=llFTFDwmGcw"}, "home_low_decline_pushup": {"id": "home_low_decline_pushup", "name": "Low-Decline Deficit Push-Ups", "env": "home", "category": "BW", "muscles": "Upper Chest / Front Delts", "equip": "Handles + Yoga Block (15cm)", "defaultSets": 3, "repRange": "10-18", "defaultReps": 12, "defaultKg": 0, "rest": 60, "partials": true, "cues": "Elevate feet ~15 cm on yoga block/step and hands on push-up handles. Shifts angle to upper chest & front delts with ZERO overhead neck compression. Tuck ribs & glutes (zero L5 sag); gaze straight down. Add 3-5 bottom partials on last set.", "video": "https://www.youtube.com/watch?v=jBH1xj-wDjk"}, "home_banded_pushup": {"id": "home_banded_pushup", "name": "Banded Push-Ups", "env": "home", "category": "Band", "muscles": "Chest / Front Delts", "equip": "Loop Band + Handles", "defaultSets": 3, "repRange": "10-20", "defaultReps": 15, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Loop band across upper back. Ribs tucked down (zero L5 sag) and head held inline with spine (don't drop chin toward floor).", "video": "https://www.youtube.com/watch?v=8cTohcawjCM"}, "gym_incline_db_press": {"id": "gym_incline_db_press", "name": "30° Incline DB Press", "env": "gym", "category": "DB", "muscles": "Upper Chest / Front Delts", "equip": "30° Bench + 2×DB (≤20 kg)", "defaultSets": 4, "repRange": "8-12", "defaultReps": 10, "defaultKg": 16, "rest": 120, "partials": true, "cues": "Set bench to 30° (hits upper chest & front delts without C5-C7 overhead jamming). Keep head flat on pad, ribs down (no L5 overarching), elbows slightly tucked in front of shoulders.", "video": "https://www.youtube.com/watch?v=8fXfwG4ftaQ"}, "gym_low_high_cable_press": {"id": "gym_low_high_cable_press", "name": "Low-to-High Single-Arm Cable Press / Fly", "env": "gym", "category": "Cable", "muscles": "Upper Chest / Front Delts", "equip": "Single Adjustable Cable (Low)", "defaultSets": 3, "repRange": "12-16 / side", "defaultReps": 14, "defaultKg": 10, "rest": 90, "partials": true, "cues": "Set pulley to lowest notch. Split stance, core braced upright, press/sweep upward at 30-45° across upper chest. Keep shoulder depressed and neck neutral.", "video": "https://www.youtube.com/watch?v=u5X5x1fw_SA"}, "home_band_pull_aparts": {"id": "home_band_pull_aparts", "name": "Band Pull-Aparts", "env": "home", "category": "Band", "muscles": "Rear Delts / Mid-Traps", "equip": "Light / Med Band", "defaultSets": 4, "repRange": "15-25", "defaultReps": 20, "defaultKg": 0, "rest": 60, "partials": true, "cues": "Shoulders depressed away from ears and chin gently tucked (C5-C7 safe). Pull band cleanly to sternum, pause 1s, control slow return.", "video": "https://www.youtube.com/watch?v=mHWlgqPvyxI"}, "home_3pt_rear_delt_fly": {"id": "home_3pt_rear_delt_fly", "name": "3-Point Supported DB Rear Delt Fly", "env": "home", "category": "DB", "muscles": "Rear Delts", "equip": "Light DB (4-8 kg) + Chair", "defaultSets": 3, "repRange": "15-20 / side", "defaultReps": 16, "defaultKg": 6, "rest": 60, "partials": true, "cues": "Free hand firmly on chair to protect L5; eyes straight down. Soft elbow, sweep DB out wide (not back toward hip) without shrugging upper traps.", "video": "https://www.youtube.com/watch?v=sIQNCJ6Xwsk"}, "gym_cable_face_pull": {"id": "gym_cable_face_pull", "name": "Cable Face Pull (Neutral Neck)", "env": "gym", "category": "Cable", "muscles": "Rear Delts / External Rotators", "equip": "Single Adjustable Cable (Rope)", "defaultSets": 4, "repRange": "12-18", "defaultReps": 15, "defaultKg": 12.5, "rest": 90, "partials": false, "cues": "Pulley at chest-to-eye height. Split stance, ribs tucked (zero L5 lean-back). Pull toward nose/ears while externally rotating hands; keep shoulders DOWN and chin tucked.", "video": "https://www.youtube.com/watch?v=-iPCIEEl_X4"}, "gym_cs_rear_delt_fly": {"id": "gym_cs_rear_delt_fly", "name": "Chest-Supported Incline DB Rear Delt Fly", "env": "gym", "category": "DB", "muscles": "Rear Delts / Upper Back", "equip": "30° Bench + Light DBs", "defaultSets": 4, "repRange": "14-20", "defaultReps": 16, "defaultKg": 6, "rest": 90, "partials": true, "cues": "Chest flat on 30° bench (zero L5 load). Gaze down at floor, shoulders depressed, sweep arms wide out to sides until inline with torso.", "video": "https://www.youtube.com/watch?v=sIQNCJ6Xwsk"}, "home_wall_db_curl": {"id": "home_wall_db_curl", "name": "Back-Against-Wall Single-Arm DB Curl", "env": "home", "category": "DB", "muscles": "Biceps", "equip": "DB (8-14 kg) + Wall", "defaultSets": 3, "repRange": "10-15 / side", "defaultReps": 12, "defaultKg": 10, "rest": 60, "partials": false, "cues": "Glutes, upper back, and back of head lightly touching wall — eliminates lumbar swing and forward head jutting.", "video": "https://www.youtube.com/watch?v=4OV5MQCxVy0"}, "home_band_wall_curl": {"id": "home_band_wall_curl", "name": "Banded Wall Bicep Curl", "env": "home", "category": "Band", "muscles": "Biceps", "equip": "Loop Band + Wall", "defaultSets": 3, "repRange": "12-20", "defaultReps": 15, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Stand on band with back and head resting cleanly against wall. Keep elbows pinned and wrists neutral.", "video": "https://www.youtube.com/watch?v=4OV5MQCxVy0"}, "gym_bayesian_cable_curl": {"id": "gym_bayesian_cable_curl", "name": "Single-Arm Bayesian Cable Curl", "env": "gym", "category": "Cable", "muscles": "Biceps (Long Head Stretch)", "equip": "Single Adjustable Cable (Low)", "defaultSets": 3, "repRange": "10-15 / side", "defaultReps": 12, "defaultKg": 7.5, "rest": 90, "partials": true, "cues": "Pulley at wrist height; face away and step slightly forward so upper arm sits behind torso. Ribs tucked, neutral neck, pause 1s in stretch.", "video": "https://www.youtube.com/watch?v=_Z8Afknw_Fc"}, "gym_incline_db_curl": {"id": "gym_incline_db_curl", "name": "45° Incline Seated DB Curl", "env": "gym", "category": "DB", "muscles": "Biceps (Long Head Stretch)", "equip": "45° Bench + 2×DB", "defaultSets": 3, "repRange": "10-15", "defaultReps": 12, "defaultKg": 10, "rest": 90, "partials": false, "cues": "Back and head resting comfortably on 45° bench pad (C5-C7 & L5 supported). Keep upper arms vertical; curl cleanly without elbows drifting forward.", "video": "https://www.youtube.com/watch?v=uCUaRFlA9vE"}, "home_floor_tricep_ext": {"id": "home_floor_tricep_ext", "name": "Lying Single-Arm DB Floor Tricep Extension", "env": "home", "category": "DB", "muscles": "Triceps", "equip": "Light/Med DB (6-10 kg)", "defaultSets": 3, "repRange": "12-15 / side", "defaultReps": 12, "defaultKg": 8, "rest": 60, "partials": false, "cues": "Supine, knees bent, head flat on floor. Lower DB gently toward opposite shoulder/ear while keeping upper arm steady; zero neck tension.", "video": "https://www.youtube.com/watch?v=2XDPNh7a8p8"}, "home_band_tricep_pullapart": {"id": "home_band_tricep_pullapart", "name": "Unanchored Band Triceps Pull-Apart", "env": "home", "category": "Band", "muscles": "Triceps", "equip": "Light/Med Loop Band", "defaultSets": 3, "repRange": "12-20 / side", "defaultReps": 15, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Anchor one hand firmly against opposite shoulder/chest (no door anchor needed). Extend working arm smoothly down/out; shoulders depressed, neck neutral.", "video": "https://www.youtube.com/watch?v=me6oxSXs81Y"}, "gym_cable_tricep_pushdown": {"id": "gym_cable_tricep_pushdown", "name": "Single-Arm Cable Tricep Pushdown", "env": "gym", "category": "Cable", "muscles": "Triceps", "equip": "Single Adjustable Cable (High)", "defaultSets": 3, "repRange": "10-15 / side", "defaultReps": 12, "defaultKg": 10, "rest": 90, "partials": false, "cues": "High pulley, neutral grip or rope end. Elbow pinned strictly to torso, shoulders down, chin gently tucked; extend fully without leaning over.", "video": "https://www.youtube.com/watch?v=0TuPVRIKDPE"}, "gym_bench_tricep_ext": {"id": "gym_bench_tricep_ext", "name": "Lying DB Bench Tricep Extension", "env": "gym", "category": "DB", "muscles": "Triceps (Long Head)", "equip": "Flat Bench + 2×DB", "defaultSets": 3, "repRange": "10-15", "defaultReps": 12, "defaultKg": 8, "rest": 90, "partials": false, "cues": "Lie flat with head supported and feet flat (neutral L5). Angle upper arms slightly back behind head for deep stretch; control negative.", "video": "https://www.youtube.com/watch?v=2XDPNh7a8p8"}, "home_bss": {"id": "home_bss", "name": "Hand-Supported Bulgarian Split Squat", "env": "home", "category": "DB", "muscles": "Quads / Glutes", "equip": "20 kg DB + Chair/Wall", "defaultSets": 4, "repRange": "8-15 / leg", "defaultReps": 10, "defaultKg": 20, "rest": 75, "partials": true, "cues": "Hold 20 kg DB in hand OPPOSITE front leg; free hand on wall/chair. Stay controlled & tall; stop just before pelvis tucks. Optional 3-5 bottom partials on last set.", "video": "https://www.youtube.com/watch?v=Amrf4J27AtA"}, "home_heels_split_squat": {"id": "home_heels_split_squat", "name": "Heels-Elevated Split Squat", "env": "home", "category": "DB", "muscles": "Quads", "equip": "20 kg DB + Wedge/Book", "defaultSets": 4, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 20, "rest": 75, "partials": true, "cues": "Elevate front heel 2-3 cm (book/folded towel), contralateral 20 kg DB, free hand on support. Keeps torso vertical for heavy quad loading with zero butt-wink.", "video": "https://www.youtube.com/watch?v=RpWOQ_kDs5U"}, "gym_leg_extension": {"id": "gym_leg_extension", "name": "Leg Extension Machine", "env": "gym", "category": "Machine", "muscles": "Quads (Rectus Femoris)", "equip": "Leg Extension Machine", "defaultSets": 4, "repRange": "10-15", "defaultReps": 12, "defaultKg": 45, "rest": 120, "partials": true, "cues": "Eliminate gap behind knees; pull hips firmly into seat handles so L5 stays glued to backrest. Control 3s lowering; add 4-5 bottom lengthened partials after full-ROM failure.", "video": "https://www.youtube.com/watch?v=d3d2yz7V26c"}, "gym_bench_bss": {"id": "gym_bench_bss", "name": "Hand-Supported Bench Bulgarian Split Squat", "env": "gym", "category": "DB", "muscles": "Quads / Glutes", "equip": "Bench + 20 kg DB (or 2×DB)", "defaultSets": 4, "repRange": "8-14 / leg", "defaultReps": 10, "defaultKg": 20, "rest": 120, "partials": true, "cues": "Rear foot top flat on bench, contralateral 20 kg DB + free hand on frame/wall (or 2×14-20 kg DBs if L5 feels rock-solid). Neutral spine, controlled depth.", "video": "https://www.youtube.com/watch?v=Amrf4J27AtA"}, "home_slider_ham_curl": {"id": "home_slider_ham_curl", "name": "Low-Bridge Slider Hamstring Curls", "env": "home", "category": "Slider", "muscles": "Hamstrings (Knee Flexion)", "equip": "Hamstring Sliders", "defaultSets": 4, "repRange": "8-15", "defaultReps": 12, "defaultKg": 0, "rest": 75, "partials": false, "cues": "Supine, head flat on floor. Lift hips only 5-10 cm with ribs tucked (do NOT arch L5). Slide out over 3s, curl heels back strongly. Progress to single-leg lowering.", "video": "https://www.youtube.com/watch?v=Dlazt593cuA"}, "home_eccentric_slider_curl": {"id": "home_eccentric_slider_curl", "name": "Single-Leg Eccentric Slider Hamstring Curl", "env": "home", "category": "Slider", "muscles": "Hamstrings (Heavy Eccentric)", "equip": "Hamstring Sliders", "defaultSets": 4, "repRange": "6-10 / leg", "defaultReps": 8, "defaultKg": 0, "rest": 75, "partials": false, "cues": "Low bridge up on 2 legs, lift 1 foot, slide working heel out over 4 full seconds with ribs tucked, drop hips, reset. High mechanical tension with zero L5 stress.", "video": "https://www.youtube.com/watch?v=Dlazt593cuA"}, "gym_standing_leg_curl": {"id": "gym_standing_leg_curl", "name": "Standing Leg Curl Machine", "env": "gym", "category": "Machine", "muscles": "Hamstrings (Knee Flexion)", "equip": "Standing Leg Curl Machine", "defaultSets": 4, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 25, "rest": 90, "partials": true, "cues": "Brace torso & front thigh firmly against pads so hips NEVER pop back or arch L5. Keep neck neutral looking down/ahead. Control 3s negative + 3-4 bottom lengthened partials on final set.", "video": "https://www.youtube.com/watch?v=IwcLkHuH7iw"}, "gym_kickstand_rdl_alt": {"id": "gym_kickstand_rdl_alt", "name": "Hand-Supported Kickstand DB RDL", "env": "gym", "category": "DB", "muscles": "Hamstrings / Glutes", "equip": "20 kg DB + Bench/Rack", "defaultSets": 4, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 20, "rest": 90, "partials": false, "cues": "80% weight on front leg, back toe down. Hold 20 kg DB in opposite hand, free hand lightly braced. Stop the instant hips stop pushing back (zero L5 rounding).", "video": "https://www.youtube.com/watch?v=TxEnYOHzhqQ"}, "home_sl_glute_bridge": {"id": "home_sl_glute_bridge", "name": "Single-Leg Floor Glute Bridge", "env": "home", "category": "DB", "muscles": "Glutes / Hamstrings", "equip": "20 kg DB", "defaultSets": 3, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 20, "rest": 60, "partials": false, "cues": "Head & shoulders flat on floor (avoids bench neck craning). Rest 20 kg DB on working hip; stop when torso and thigh form a straight line (no L5 hyperextension).", "video": "https://www.youtube.com/watch?v=91EUeiZsSNc"}, "home_banded_glute_bridge": {"id": "home_banded_glute_bridge", "name": "Banded Floor Glute Bridge (Foot Slightly Out)", "env": "home", "category": "Band", "muscles": "Glutes / Hamstrings", "equip": "Mini Band + 20 kg DB", "defaultSets": 3, "repRange": "15-20", "defaultReps": 16, "defaultKg": 20, "rest": 60, "partials": false, "cues": "Mini band above knees, heels ~10 cm further forward to recruit hamstrings + glutes. Ribs tucked, head flat, pause 2s at top.", "video": "https://www.youtube.com/watch?v=91EUeiZsSNc"}, "gym_sl_bench_hip_thrust": {"id": "gym_sl_bench_hip_thrust", "name": "Single-Leg DB Bench Hip Thrust", "env": "gym", "category": "DB", "muscles": "Glutes / Hamstrings", "equip": "Bench + 20 kg DB", "defaultSets": 3, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 20, "rest": 90, "partials": false, "cues": "C5-C7 TIP: Support head with free hand or keep chin gently tucked so eyes move with torso (zero neck craning). Hinge ribs and pelvis together to keep L5 completely neutral.", "video": "https://www.youtube.com/watch?v=U5BWc-hS4F0"}, "gym_cable_pull_through": {"id": "gym_cable_pull_through", "name": "Cable Pull-Through", "env": "gym", "category": "Cable", "muscles": "Glutes / Hamstrings", "equip": "Single Adjustable Cable (Low)", "defaultSets": 4, "repRange": "12-15", "defaultReps": 14, "defaultKg": 25, "rest": 120, "partials": false, "cues": "Zero vertical spinal compression on L5! Low pulley with rope/handle between legs, soft knees, push hips back while keeping spine straight & chin tucked; squeeze glutes to neutral (don't hyperextend).", "video": "https://www.youtube.com/watch?v=SuTI-n84ezA"}, "home_sl_calf_raise": {"id": "home_sl_calf_raise", "name": "Single-Leg Calf Raise", "env": "home", "category": "DB", "muscles": "Calves", "equip": "20 kg DB + Block/Step", "defaultSets": 3, "repRange": "12-20 / leg", "defaultReps": 15, "defaultKg": 20, "rest": 60, "partials": true, "cues": "Ball of foot on yoga block/step, DB in working-side hand, free hand on wall. Full 2-second pause in deep bottom stretch + 5 bottom partials on last set.", "video": "https://www.youtube.com/watch?v=wZfr_svtSr0"}, "home_bw_tempo_calf": {"id": "home_bw_tempo_calf", "name": "Slow-Tempo Single-Leg Calf Raise (BW)", "env": "home", "envs": ["home", "bw"], "category": "BW", "muscles": "Calves", "equip": "Zero Equipment (Wall)", "defaultSets": 3, "repRange": "15-25 / leg", "defaultReps": 20, "defaultKg": 0, "rest": 60, "partials": true, "cues": "Hand lightly on wall, tall neutral spine. 3-second lower, 2-second peak squeeze (or bottom stretch if on a curb/step). Add 5 bottom partials at failure.", "video": "https://www.youtube.com/watch?v=ElcvJ0kjt6c"}, "gym_sl_db_calf": {"id": "gym_sl_db_calf", "name": "Single-Leg DB Calf Raise (Step/Plate)", "env": "gym", "category": "DB", "muscles": "Calves", "equip": "20 kg DB + Plate/Step", "defaultSets": 3, "repRange": "12-20 / leg", "defaultReps": 15, "defaultKg": 20, "rest": 75, "partials": true, "cues": "Working-side hand holds 20 kg DB, free hand on cable frame/wall. 2s pause at full bottom stretch + 5 bottom lengthened partials at failure.", "video": "https://www.youtube.com/watch?v=wZfr_svtSr0"}, "gym_cable_calf_raise": {"id": "gym_cable_calf_raise", "name": "Single-Leg Cable Calf Raise", "env": "gym", "category": "Cable", "muscles": "Calves", "equip": "Single Cable (Low) + Plate", "defaultSets": 3, "repRange": "12-20 / leg", "defaultReps": 15, "defaultKg": 20, "rest": 75, "partials": true, "cues": "Low pulley handle in working-side hand, stand on edge/plate, free hand braced on frame. Smooth 2s bottom stretch pause.", "video": "https://www.youtube.com/watch?v=wZfr_svtSr0"}, "home_dead_bugs": {"id": "home_dead_bugs", "name": "Dead Bugs", "env": "home", "envs": ["home", "bw"], "category": "Core", "muscles": "Deep Core / L5 Stability", "equip": "Bodyweight (Floor)", "defaultSets": 3, "repRange": "8-12 / side", "defaultReps": 10, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Supine, head relaxed on floor. Exhale and press lower back gently into floor with ZERO gap as you slowly extend opposite arm & leg.", "video": "https://www.youtube.com/watch?v=o4GKiEoYClI"}, "gym_dead_bugs": {"id": "gym_dead_bugs", "name": "Dead Bugs (Mat)", "env": "gym", "category": "Core", "muscles": "Deep Core / L5 Stability", "equip": "Floor Mat", "defaultSets": 3, "repRange": "8-12 / side", "defaultReps": 10, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Spine-neutral anti-extension work — zero lumbar flexion or hanging-leg-raise irritation. Keep lower back glued to mat.", "video": "https://www.youtube.com/watch?v=o4GKiEoYClI"}, "home_floor_pullover": {"id": "home_floor_pullover", "name": "Supine DB Floor Pullover", "env": "home", "category": "DB", "muscles": "Lats / Serratus", "equip": "Up to 20 kg DB", "defaultSets": 4, "repRange": "10-15", "defaultReps": 12, "defaultKg": 20, "rest": 75, "partials": true, "cues": "Supine, knees bent, head flat, ribs pinned DOWN so L5 never arches. Lower DB smoothly behind head until light tap, pull with lats and stop just above face for constant tension.", "video": "https://www.youtube.com/watch?v=ieFKuQAGYIA"}, "gym_lat_pulldown": {"id": "gym_lat_pulldown", "name": "Lat Pulldown Machine", "env": "gym", "category": "Machine", "muscles": "Lats / Upper Back", "equip": "Lat Pulldown Machine", "defaultSets": 4, "repRange": "8-12", "defaultReps": 10, "defaultKg": 45, "rest": 120, "partials": true, "cues": "Thigh pad snug. Keep gaze straight ahead (NEVER crane neck up at the bar for C5-C7). Slight torso lean, depress shoulders first, drive elbows down toward hips.", "video": "https://www.youtube.com/watch?v=lmatGLlm1qs"}, "gym_bench_pullover": {"id": "gym_bench_pullover", "name": "Supine DB Bench Pullover", "env": "gym", "category": "DB", "muscles": "Lats / Upper Chest", "equip": "Flat Bench + 20 kg DB", "defaultSets": 4, "repRange": "10-15", "defaultReps": 12, "defaultKg": 20, "rest": 120, "partials": false, "cues": "Head & spine fully supported on flat bench (feet flat or up on bench edge so L5 stays neutral). Ribs tucked down as arms reach back; pull with lats to above face.", "video": "https://www.youtube.com/watch?v=ieFKuQAGYIA"}, "home_deficit_pushup": {"id": "home_deficit_pushup", "name": "Deficit Push-Ups", "env": "home", "category": "BW", "muscles": "Chest / Front Delts / Triceps", "equip": "Push-Up Handles / Blocks", "defaultSets": 4, "repRange": "10-20", "defaultReps": 15, "defaultKg": 0, "rest": 75, "partials": true, "cues": "Hands on handles/blocks for deep pec stretch. Ribs tucked (zero L5 sag) and gaze straight down between hands (C5-C7 neutral). Add 3-5 bottom partials on last set.", "video": "https://www.youtube.com/watch?v=K-l4kHlgGeM"}, "home_3pt_upperback_row": {"id": "home_3pt_upperback_row", "name": "3-Point DB Upper-Back Row (45° Flare)", "env": "home", "category": "DB", "muscles": "Mid-Traps / Rhomboids / Rear Delts", "equip": "Up to 20 kg DB + Chair", "defaultSets": 4, "repRange": "10-15 / side", "defaultReps": 12, "defaultKg": 16, "rest": 75, "partials": true, "cues": "Free hand braced firmly on chair (protects L5), eyes straight down at floor. Flare elbow out ~45° to hit mid-back & rear delts; keep shoulders pulled DOWN away from ears.", "video": "https://www.youtube.com/watch?v=uTKJk5KVgZo"}, "gym_cs_upperback_row": {"id": "gym_cs_upperback_row", "name": "Chest-Supported Incline DB Upper-Back Row", "env": "gym", "category": "DB", "muscles": "Mid-Traps / Rhomboids / Rear Delts", "equip": "30° Bench + 2×DB (≤20 kg)", "defaultSets": 4, "repRange": "10-14", "defaultReps": 12, "defaultKg": 14, "rest": 120, "partials": true, "cues": "Chest flat on 30° bench — zero L5 fatigue! Gaze down at floor (neutral neck), flare elbows ~45° and squeeze shoulder blades without shrugging.", "video": "https://www.youtube.com/watch?v=llFTFDwmGcw"}, "gym_sa_cable_row": {"id": "gym_sa_cable_row", "name": "Single-Arm Split-Stance Cable Row (45°)", "env": "gym", "category": "Cable", "muscles": "Mid-Back / Rear Delts", "equip": "Single Adjustable Cable (Mid)", "defaultSets": 4, "repRange": "10-15 / side", "defaultReps": 12, "defaultKg": 15, "rest": 90, "partials": false, "cues": "Pulley at chest height. Athletic split stance, tall neutral spine, free hand on hip/knee. Pull elbow back at ~45° without twisting L5 or shrugging.", "video": "https://www.youtube.com/watch?v=yqXd0UI1PW8"}, "home_band_lat_raise": {"id": "home_band_lat_raise", "name": "Scapular-Plane Banded Lateral Raise", "env": "home", "category": "Band", "muscles": "Side Delts", "equip": "Light Loop Band", "defaultSets": 4, "repRange": "15-25", "defaultReps": 18, "defaultKg": 0, "rest": 60, "partials": true, "cues": "Stand on light band. Raise arms ~30° forward of torso (scapular plane) ONLY to shoulder height; keep upper traps quiet & chin tucked.", "video": "https://www.youtube.com/watch?v=dlxw3Qkjq9o"}, "home_db_lat_raise": {"id": "home_db_lat_raise", "name": "Leaning Single-Arm DB Lateral Raise", "env": "home", "category": "DB", "muscles": "Side Delts", "equip": "Light DB (4-8 kg) + Support", "defaultSets": 4, "repRange": "12-20 / side", "defaultReps": 15, "defaultKg": 6, "rest": 60, "partials": true, "cues": "Hold doorframe/chair with free hand. Raise 30° forward in scapular plane to shoulder height only; zero neck shrugging.", "video": "https://www.youtube.com/watch?v=pgrWjBfaFe8"}, "gym_cable_lat_raise": {"id": "gym_cable_lat_raise", "name": "Single-Arm Cable Lateral Raise", "env": "gym", "category": "Cable", "muscles": "Side Delts (Stretched Load)", "equip": "Single Adjustable Cable (Hip)", "defaultSets": 4, "repRange": "12-18 / side", "defaultReps": 15, "defaultKg": 5, "rest": 75, "partials": true, "cues": "Set pulley at wrist/hip height for peak stretch tension. Raise 30° forward (scapular plane) to shoulder height; keep shoulders depressed & neck relaxed. Add bottom partials on final set.", "video": "https://www.youtube.com/watch?v=wCZn-v09cTY"}, "gym_seated_db_lat_raise": {"id": "gym_seated_db_lat_raise", "name": "Seated Scapular-Plane DB Lateral Raise", "env": "gym", "category": "DB", "muscles": "Side Delts", "equip": "Upright Bench + Light DBs", "defaultSets": 4, "repRange": "12-20", "defaultReps": 15, "defaultKg": 6, "rest": 75, "partials": true, "cues": "Sit tall with back supported on 75-85° bench (zero lumbar swing). Raise ~30° forward of torso to shoulder height; keep upper traps quiet.", "video": "https://www.youtube.com/watch?v=pgrWjBfaFe8"}, "gym_cable_rear_delt_fly": {"id": "gym_cable_rear_delt_fly", "name": "Single-Arm Cable Rear Delt Fly", "env": "gym", "category": "Cable", "muscles": "Rear Delts", "equip": "Single Adjustable Cable (High)", "defaultSets": 3, "repRange": "12-18 / side", "defaultReps": 15, "defaultKg": 5, "rest": 75, "partials": true, "cues": "Pulley slightly above shoulder height; brace free hand on cable pole. Keep shoulders DOWN and sweep arm back & slightly down at 45° without shrugging.", "video": "https://www.youtube.com/watch?v=FeERX9UwspY"}, "home_wall_hammer_curl": {"id": "home_wall_hammer_curl", "name": "Wall DB Hammer Curls", "env": "home", "category": "DB", "muscles": "Biceps / Brachialis", "equip": "DB (8-14 kg) + Wall", "defaultSets": 3, "repRange": "12-18 / side", "defaultReps": 14, "defaultKg": 10, "rest": 60, "partials": false, "cues": "Glutes, upper back, and head resting gently against wall. Neutral palms-in grip; zero swinging.", "video": "https://www.youtube.com/watch?v=VqoFbCmRyyk"}, "gym_seated_hammer_curl": {"id": "gym_seated_hammer_curl", "name": "Seated Supported DB Hammer Curls", "env": "gym", "category": "DB", "muscles": "Biceps / Brachialis", "equip": "Upright Bench + 2×DB", "defaultSets": 3, "repRange": "10-15", "defaultReps": 12, "defaultKg": 10, "rest": 75, "partials": false, "cues": "Back and head supported against upright bench pad to keep L5 & C5-C7 completely stable. Neutral palms-in grip.", "video": "https://www.youtube.com/watch?v=VqoFbCmRyyk"}, "gym_cable_hammer_curl": {"id": "gym_cable_hammer_curl", "name": "Single-Arm Cable Hammer Curl", "env": "gym", "category": "Cable", "muscles": "Biceps / Brachialis", "equip": "Single Adjustable Cable (Low)", "defaultSets": 3, "repRange": "12-16 / side", "defaultReps": 14, "defaultKg": 7.5, "rest": 75, "partials": false, "cues": "Low pulley with rope end or strap, neutral thumb-up grip. Elbows pinned to ribs, tall spine, neutral chin.", "video": "https://www.youtube.com/watch?v=Pl9mdRlDLto"}, "gym_bench_tricep_kickback": {"id": "gym_bench_tricep_kickback", "name": "Bench-Supported DB Tricep Kickback", "env": "gym", "category": "DB", "muscles": "Triceps (Shortened)", "equip": "Bench + Light/Med DB", "defaultSets": 3, "repRange": "12-16 / side", "defaultReps": 14, "defaultKg": 8, "rest": 75, "partials": false, "cues": "Brace free hand firmly on bench (protects L5), gaze down at floor (C5-C7 neutral). Upper arm parallel to floor; lock out cleanly and pause 1s.", "video": "https://www.youtube.com/watch?v=om2bTuwKGes"}, "home_kickstand_rdl": {"id": "home_kickstand_rdl", "name": "Hand-Supported Kickstand (B-Stance) RDL", "env": "home", "category": "DB", "muscles": "Hamstrings / Glutes", "equip": "20 kg DB + Chair/Wall", "defaultSets": 4, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 20, "rest": 75, "partials": false, "cues": "80% weight on front foot, back toe down for balance. 20 kg DB in opposite hand, free hand lightly braced. Hinge strictly at hips and STOP the instant hips stop moving back (zero L5 rounding). Chin tucked inline with torso.", "video": "https://www.youtube.com/watch?v=TxEnYOHzhqQ"}, "home_long_lever_bridge": {"id": "home_long_lever_bridge", "name": "Long-Lever Single-Leg Floor Bridge", "env": "home", "category": "DB", "muscles": "Hamstrings / Glutes", "equip": "20 kg DB (or BW)", "defaultSets": 4, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 10, "rest": 75, "partials": false, "cues": "Place working heel further forward (~120° knee angle) to shift load straight into hamstrings. Ribs tucked, head flat, low neutral lift.", "video": "https://www.youtube.com/watch?v=91EUeiZsSNc"}, "home_slider_rev_lunge": {"id": "home_slider_rev_lunge", "name": "Hand-Supported Slider Reverse Lunge", "env": "home", "category": "Slider", "muscles": "Quads / Glutes", "equip": "20 kg DB + Sliders + Wall", "defaultSets": 4, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 20, "rest": 75, "partials": false, "cues": "Back foot on slider, 20 kg DB in opposite hand, free hand on chair/wall. Controlled 3-second slide back, drive straight up through front foot.", "video": "https://www.youtube.com/watch?v=a4DT_t50QVY"}, "gym_heels_goblet_squat": {"id": "gym_heels_goblet_squat", "name": "Heels-Elevated DB Goblet / Split Squat", "env": "gym", "category": "DB", "muscles": "Quads / Glutes", "equip": "20 kg DB (or 2×DB Split) + Plates", "defaultSets": 4, "repRange": "10-15", "defaultReps": 12, "defaultKg": 20, "rest": 120, "partials": true, "cues": "Elevate heels on small plates (keeps torso vertical to protect L5 and prevents butt-wink). Hold 20 kg DB tight to chest, or use Heels-Elevated Split Squat with 2×14-20 kg DBs for extra load.", "video": "https://www.youtube.com/watch?v=RUXLuZ_GLrE"}, "gym_sl_leg_extension": {"id": "gym_sl_leg_extension", "name": "Single-Leg Extension Machine", "env": "gym", "category": "Machine", "muscles": "Quads", "equip": "Leg Extension Machine", "defaultSets": 4, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 22.5, "rest": 90, "partials": true, "cues": "Back firmly against pad, zero L5 lift. Full controlled 3s negative + 3-4 bottom partials on last set.", "video": "https://www.youtube.com/watch?v=d3d2yz7V26c"}, "gym_standing_leg_curl_tempo": {"id": "gym_standing_leg_curl_tempo", "name": "Standing Leg Curl Machine (3s Negative)", "env": "gym", "category": "Machine", "muscles": "Hamstrings (Eccentric)", "equip": "Standing Leg Curl Machine", "defaultSets": 3, "repRange": "10-15 / leg", "defaultReps": 12, "defaultKg": 22.5, "rest": 90, "partials": true, "cues": "Brings weekly direct hamstrings to 11 sets! Brace torso into pad (zero L5 arch), pause 1s at peak squeeze, lower over 3 full seconds.", "video": "https://www.youtube.com/watch?v=IwcLkHuH7iw"}, "gym_db_rdl": {"id": "gym_db_rdl", "name": "DB Romanian Deadlift (Mid-Shin Stop)", "env": "gym", "category": "DB", "muscles": "Hamstrings / Glutes", "equip": "2×DB (≤20 kg each)", "defaultSets": 3, "repRange": "10-14", "defaultReps": 12, "defaultKg": 18, "rest": 120, "partials": false, "cues": "L5 SAFE RULE: Keep DBs glued to thighs, soft knees, gaze moves down with torso (C5-C7 neutral). Stop immediately when hips finish moving back (usually knee/upper-shin) — zero lower-back rounding.", "video": "https://www.youtube.com/watch?v=hu3jRvTc_po"}, "home_clamshells": {"id": "home_clamshells", "name": "Side-Lying Banded Hip Abduction / Clamshells", "env": "home", "category": "Band", "muscles": "Glute Medius / L5 Pelvic Stability", "equip": "Mini Glute Band", "defaultSets": 3, "repRange": "15-20 / side", "defaultReps": 18, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Mini band above knees, head supported on bottom arm or pillow. Keep pelvis stacked (don't roll backward) — strengthens glute medius to offload L5.", "video": "https://www.youtube.com/watch?v=39vuP5xozsI"}, "home_standing_band_abd": {"id": "home_standing_band_abd", "name": "Standing Banded Hip Abduction", "env": "home", "category": "Band", "muscles": "Glute Medius", "equip": "Mini Band + Wall", "defaultSets": 3, "repRange": "15-20 / side", "defaultReps": 18, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Band around ankles, hand lightly on wall, soft standing knee. Lead out with heel without leaning torso sideways.", "video": "https://www.youtube.com/watch?v=GSj96YuueXc"}, "gym_cable_hip_abduction": {"id": "gym_cable_hip_abduction", "name": "Standing Cable Hip Abduction", "env": "gym", "category": "Cable", "muscles": "Glute Medius / L5 Pelvic Stability", "equip": "Single Cable (Low) + Strap/Handle", "defaultSets": 3, "repRange": "12-18 / side", "defaultReps": 15, "defaultKg": 5, "rest": 75, "partials": false, "cues": "Low pulley looped around outer ankle/foot, free hand braced on frame. Lead out with heel, keep torso completely upright with zero L5 side-bend.", "video": "https://www.youtube.com/watch?v=GSj96YuueXc"}, "gym_db_side_hip_abd": {"id": "gym_db_side_hip_abd", "name": "Side-Lying DB Hip Abduction (Mat)", "env": "gym", "category": "DB", "muscles": "Glute Medius / L5 Pelvic Stability", "equip": "Mat + Light DB (4-8 kg on thigh)", "defaultSets": 3, "repRange": "15-20 / side", "defaultReps": 16, "defaultKg": 6, "rest": 60, "partials": false, "cues": "Lie on side with head resting on bottom arm (C5-C7 neutral). Rest light DB gently on outer thigh above knee; keep pelvis stacked upright and lift straight up without rolling back.", "video": "https://www.youtube.com/watch?v=39vuP5xozsI"}, "shared_side_plank": {"id": "shared_side_plank", "name": "Side Plank (Isometric Hold)", "env": "both", "envs": ["home", "gym", "bw"], "category": "Core", "muscles": "Obliques / QL / L5 Stability", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "25-40s / side", "defaultReps": 30, "defaultKg": 0, "rest": 45, "isHold": true, "holdPresets": [25, 30, 40], "partials": false, "cues": "Elbow directly under shoulder, hips stacked high. Keep head inline with spine (never let head droop sideways for C5-C7). Use the built-in Hold Timer below.", "video": "https://www.youtube.com/watch?v=sKMD_pbNm7w"}, "shared_bird_dogs": {"id": "shared_bird_dogs", "name": "Bird Dogs", "env": "both", "envs": ["home", "gym", "bw"], "category": "Core", "muscles": "Spinal Stabilizers / Multifidus", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "8-10 / side", "defaultReps": 10, "defaultKg": 0, "rest": 45, "partials": false, "cues": "Push heel straight back (not high up) and reach arm forward without letting hips twist or L5 sag. Chin tucked looking straight down; pause 2s per rep.", "video": "https://www.youtube.com/watch?v=LPH8i8kLrB0"}, "bw_tempo_pushup": {"id": "bw_tempo_pushup", "name": "Strict Tempo Push-Ups (3s Lower)", "env": "bw", "category": "BW", "muscles": "Chest / Triceps", "equip": "Zero Equipment (Floor)", "defaultSets": 4, "repRange": "8-16", "defaultReps": 12, "defaultKg": 0, "rest": 75, "partials": true, "cues": "Elbows ~45° from torso, 3s slow lower + 1s hover pause above floor. Ribs tucked & glutes tight (zero L5 sag); gaze straight down between hands so C5-C7 stays neutral.", "video": "https://www.youtube.com/watch?v=At8PRTDDhrU"}, "bw_offset_pushup": {"id": "bw_offset_pushup", "name": "Staggered / Offset Push-Ups", "env": "bw", "category": "BW", "muscles": "Chest / Front Delts (Unilateral Bias)", "equip": "Zero Equipment (Floor)", "defaultSets": 4, "repRange": "8-14 / side", "defaultReps": 10, "defaultKg": 0, "rest": 75, "partials": false, "cues": "Place one hand ~10 cm forward/wider to overload the working pec without weights. Keep hips square (no L5 twist) and neck neutral looking straight down.", "video": "https://www.youtube.com/watch?v=DzWzekJ1ZGs"}, "bw_supine_floor_row": {"id": "bw_supine_floor_row", "name": "Supine Floor Elbow Drives (Lat Row)", "env": "bw", "category": "BW", "muscles": "Lats / Mid-Back", "equip": "Zero Equipment (Floor)", "defaultSets": 4, "repRange": "10-16 (3s Squeeze)", "defaultReps": 12, "defaultKg": 0, "rest": 75, "partials": false, "cues": "100% L5 & C5-C7 SAFE BACK PULL: Lie supine, knees bent, head flat on floor, elbows tucked ~30° from ribs. Drive elbows firmly into floor to hover upper back 2-5 cm; squeeze lats 3 full seconds per rep with shoulders depressed.", "video": "https://www.youtube.com/watch?v=Q4k1SPtG8mA"}, "bw_floor_lat_pull": {"id": "bw_floor_lat_pull", "name": "Prone Floor Lat Pulls (Forehead Flat)", "env": "bw", "category": "BW", "muscles": "Lats / Lower Traps", "equip": "Zero Equipment (Floor)", "defaultSets": 4, "repRange": "12-16 (2s Squeeze)", "defaultReps": 14, "defaultKg": 0, "rest": 75, "partials": false, "cues": "SPINE SAFE: Keep forehead resting flat on floor/folded hand (ZERO neck extension for C5-C7) and brace abs/glutes so ribs stay down (ZERO L5 hyperextension). Reach arms forward, then pull elbows firmly down to ribs.", "video": "https://www.youtube.com/watch?v=MadIKvihYBI"}, "bw_pseudo_planche_pushup": {"id": "bw_pseudo_planche_pushup", "name": "Pseudo-Planche Push-Ups (Lean Forward)", "env": "bw", "category": "BW", "muscles": "Upper Chest / Front Delts", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "8-14", "defaultReps": 10, "defaultKg": 0, "rest": 75, "partials": true, "cues": "C5-C7 SAFE FRONT-DELT OVERLOAD (replaces Pike Push-Ups): Turn fingers slightly out, lean shoulders forward past wrists while staying horizontal. Tuck ribs/glutes (zero L5 sag) and gaze straight down.", "video": "https://www.youtube.com/watch?v=cFHPFmhlDjg"}, "bw_knee_lean_pushup": {"id": "bw_knee_lean_pushup", "name": "Kneeling Lean-Forward Push-Ups", "env": "bw", "category": "BW", "muscles": "Upper Chest / Front Delts", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "10-16", "defaultReps": 12, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Easier scalable version of Pseudo-Planche Push-Ups. Shift shoulders forward over wrists with ribs tucked and straight line from knees to head.", "video": "https://www.youtube.com/watch?v=7b-BCPj54RA"}, "bw_wall_angels": {"id": "bw_wall_angels", "name": "Wall Angels (Scapular Wall Slides)", "env": "bw", "category": "BW", "muscles": "Rear Delts / Mid-Traps / External Rotators", "equip": "Zero Equipment (Wall)", "defaultSets": 4, "repRange": "12-18 (Slow)", "defaultReps": 15, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Feet ~15 cm from wall; keep glutes, lower back, upper back, and back of head touching wall (100% C5-C7 & L5 neutral). Press wrists/elbows actively back into wall as you slide slowly.", "video": "https://www.youtube.com/watch?v=1UU4VvklQ44"}, "bw_prone_tw_raises": {"id": "bw_prone_tw_raises", "name": "Prone Floor T-W Rear Delt Raises", "env": "bw", "category": "BW", "muscles": "Rear Delts / Rhomboids", "equip": "Zero Equipment (Floor)", "defaultSets": 4, "repRange": "12-18 (2s Hold)", "defaultReps": 15, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Keep forehead resting flat on floor/towel (ZERO neck craning) and gently brace abs so L5 never arches. Thumbs pointing up, pull shoulders DOWN away from ears, lift arms into T or W and pause 2s.", "video": "https://www.youtube.com/watch?v=QdGTI4Lshg4"}, "bw_leg_hook_curl": {"id": "bw_leg_hook_curl", "name": "Supine Self-Resisted Leg-Hook Bicep Curl", "env": "bw", "category": "BW", "muscles": "Biceps / Brachialis", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "10-15 / side", "defaultReps": 12, "defaultKg": 0, "rest": 60, "partials": false, "cues": "100% SPINE-SUPPORTED: Lie supine (head & L5 completely flat on floor). Hook hand/forearm under your own bent thigh, press thigh gently downward to dial heavy resistance, and curl 3s up / 3s down.", "video": "https://www.youtube.com/watch?v=astPQqDb1s4"}, "bw_self_res_curl": {"id": "bw_self_res_curl", "name": "Wall-Backed Self-Resisted Bicep Curl", "env": "bw", "category": "BW", "muscles": "Biceps", "equip": "Zero Equipment (Wall)", "defaultSets": 3, "repRange": "10-15 / side", "defaultReps": 12, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Stand with glutes, upper back, and head resting against wall. Place opposite palm on working wrist to resist smoothly through a full 3s up / 3s down curl.", "video": "https://www.youtube.com/watch?v=3LixnZr0YKo"}, "bw_close_pushup": {"id": "bw_close_pushup", "name": "Close-Grip (Elbows-Tucked) Push-Ups", "env": "bw", "category": "BW", "muscles": "Triceps / Inner Chest", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "10-16", "defaultReps": 12, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Hands shoulder-width or slightly narrower with elbows tucked tightly alongside ribs (joint-friendly). Ribs down (zero L5 sag), gaze straight down for neutral C5-C7.", "video": "https://www.youtube.com/watch?v=F1Lq9LnyvVc"}, "bw_floor_tricep_ext": {"id": "bw_floor_tricep_ext", "name": "Bodyweight Floor Tricep Extensions", "env": "bw", "category": "BW", "muscles": "Triceps (Long Head)", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "10-15", "defaultReps": 12, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Start in kneeling (or full) forearm plank with ribs braced tightly (zero L5 sag) and eyes straight down. Press palms smoothly into floor to extend elbows; lower slowly.", "video": "https://www.youtube.com/watch?v=PXGFHB9toh8"}, "bw_pause_pushup": {"id": "bw_pause_pushup", "name": "2-Second Dead-Stop Pause Push-Ups", "env": "bw", "category": "BW", "muscles": "Chest / Front Delts / Triceps", "equip": "Zero Equipment (Floor)", "defaultSets": 4, "repRange": "8-15", "defaultReps": 12, "defaultKg": 0, "rest": 75, "partials": true, "cues": "Lower over 3s, pause dead-still 2 full seconds just off the floor (eliminates bounce for max pec tension), press cleanly up. Ribs tucked, gaze straight down.", "video": "https://www.youtube.com/watch?v=At8PRTDDhrU"}, "bw_supine_upperback_row": {"id": "bw_supine_upperback_row", "name": "Supine Wide-Elbow Floor Row (45°)", "env": "bw", "category": "BW", "muscles": "Mid-Traps / Rhomboids / Rear Delts", "equip": "Zero Equipment (Floor)", "defaultSets": 4, "repRange": "10-16 (3s Hold)", "defaultReps": 12, "defaultKg": 0, "rest": 75, "partials": false, "cues": "Lie supine, knees bent, head flat on floor (C5-C7 & L5 supported). Flare elbows out ~45° from torso, drive elbows straight into floor to pinch shoulder blades for 3s without shrugging.", "video": "https://www.youtube.com/watch?v=5ZaKt_AJlyw"}, "bw_wall_iso_lat_raise": {"id": "bw_wall_iso_lat_raise", "name": "Wall-Press Isometric Lateral Raise", "env": "bw", "category": "BW", "muscles": "Side Delts", "equip": "Zero Equipment (Wall)", "defaultSets": 4, "repRange": "15-20s / side", "defaultReps": 15, "defaultKg": 0, "rest": 60, "isHold": true, "holdPresets": [10, 15, 20], "partials": false, "cues": "C5-C7 SAFE SIDE-DELT TENSION: Stand sideways by a wall, arm ~30° forward (scapular plane) with soft elbow. Press back of wrist/forearm steadily into wall at ~75-85% effort while keeping shoulder DEPRESSED and neck totally relaxed.", "video": "https://www.youtube.com/watch?v=TNoS1IesgEg"}, "bw_self_res_lat_raise": {"id": "bw_self_res_lat_raise", "name": "Self-Resisted Scapular Lateral Raise", "env": "bw", "category": "BW", "muscles": "Side Delts", "equip": "Zero Equipment (Wall/Standing)", "defaultSets": 4, "repRange": "12-16 / side", "defaultReps": 14, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Rest back/head against wall. Place opposite hand gently over outer working forearm to apply smooth resistance as you raise 30° forward to shoulder height only; keep upper traps quiet.", "video": "https://www.youtube.com/watch?v=ldMl3J7MzXE"}, "bw_tempo_split_squat": {"id": "bw_tempo_split_squat", "name": "Bodyweight Tempo Split Squat (3s + 2s Pause)", "env": "bw", "category": "BW", "muscles": "Quads / Glutes", "equip": "Zero Equipment (Wall Opt)", "defaultSets": 4, "repRange": "10-16 / leg", "defaultReps": 12, "defaultKg": 0, "rest": 75, "partials": true, "cues": "Hand lightly on wall if needed. Stay tall (zero L5 rounding), lower over 3 full seconds, hold 2s just above floor, drive smoothly up. Add 4-5 bottom partials on last set.", "video": "https://www.youtube.com/watch?v=YuLqw3kHPaw"}, "bw_wall_sit": {"id": "bw_wall_sit", "name": "Isometric Wall Sit (90° — 1-Leg Option)", "env": "bw", "category": "BW", "muscles": "Quads (High Tension Iso)", "equip": "Zero Equipment (Wall)", "defaultSets": 4, "repRange": "35-60s Hold", "defaultReps": 45, "defaultKg": 0, "rest": 75, "isHold": true, "holdPresets": [30, 45, 60], "partials": false, "cues": "Back, ribs, and back of head flat against wall (zero L5 shear or C5-C7 strain). Knees stacked over ankles; progress by lifting one heel/foot slightly off floor.", "video": "https://www.youtube.com/watch?v=cWTZ8Am1Ee0"}, "bw_hamstring_walkout": {"id": "bw_hamstring_walkout", "name": "Low-Bridge Hamstring Walkouts", "env": "bw", "category": "BW", "muscles": "Hamstrings (Eccentric + Knee Flexion)", "equip": "Zero Equipment (Floor)", "defaultSets": 4, "repRange": "8-12 Walkouts", "defaultReps": 10, "defaultKg": 0, "rest": 75, "partials": false, "cues": "Supine, head flat on floor. Lift hips only 5-10 cm with ribs tucked (do NOT arch L5). Take small slow heel steps out until legs are nearly straight, hold 2s, walk back in.", "video": "https://www.youtube.com/watch?v=YOnrl0Ar6D4"}, "bw_long_lever_sl_bridge": {"id": "bw_long_lever_sl_bridge", "name": "Long-Lever Single-Leg Hamstring Bridge", "env": "bw", "category": "BW", "muscles": "Hamstrings / Glutes", "equip": "Zero Equipment (Floor)", "defaultSets": 4, "repRange": "10-15 / leg (3s Lower)", "defaultReps": 12, "defaultKg": 0, "rest": 75, "partials": false, "cues": "Place working heel further forward (~120° knee angle) to hammer hamstrings with zero sliders or L5 stress. Head flat, ribs down, lift low neutral bridge and lower over 3s.", "video": "https://www.youtube.com/watch?v=91EUeiZsSNc"}, "bw_sl_glute_bridge": {"id": "bw_sl_glute_bridge", "name": "Single-Leg Floor Glute Bridge (2s Pause)", "env": "bw", "category": "BW", "muscles": "Glutes / Hamstrings", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "12-18 / leg", "defaultReps": 15, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Head & shoulders flat on floor. Drive through heel, stop when torso & thigh form a straight line (zero L5 hyperextension), hold 2s squeeze at top, lower over 3s.", "video": "https://www.youtube.com/watch?v=91EUeiZsSNc"}, "bw_frog_pump": {"id": "bw_frog_pump", "name": "Frog Pump Floor Bridges", "env": "bw", "category": "BW", "muscles": "Glutes", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "20-30", "defaultReps": 25, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Soles of feet pressed together, knees open wide, head flat on floor, ribs tucked down. Squeeze glutes hard at top with zero L5 overarching.", "video": "https://www.youtube.com/watch?v=rgljhH1X4vc"}, "bw_bent_knee_calf": {"id": "bw_bent_knee_calf", "name": "Bent-Knee Single-Leg Soleus Calf Raise", "env": "bw", "category": "BW", "muscles": "Calves (Soleus)", "equip": "Zero Equipment (Wall)", "defaultSets": 3, "repRange": "15-25 / leg", "defaultReps": 20, "defaultKg": 0, "rest": 60, "partials": true, "cues": "Keep working knee bent ~25° throughout while hand rests lightly on wall. Slow 3s lower + 2s peak hold to isolate deep soleus.", "video": "https://www.youtube.com/watch?v=ElcvJ0kjt6c"}, "bw_sl_hip_hinge": {"id": "bw_sl_hip_hinge", "name": "Wall-Supported Kickstand Hip Hinge", "env": "bw", "category": "BW", "muscles": "Hamstrings / Glutes", "equip": "Zero Equipment (Wall)", "defaultSets": 4, "repRange": "12-16 / leg (3s Lower)", "defaultReps": 14, "defaultKg": 0, "rest": 75, "partials": false, "cues": "80% weight on front leg, back toe light (or hand lightly on wall). Hinge strictly at hips over 3s, pause 2s in deep hamstring stretch, STOP before L5 rounds. Chin tucked inline with torso.", "video": "https://www.youtube.com/watch?v=68g0Svu3E0o"}, "bw_tempo_rev_lunge": {"id": "bw_tempo_rev_lunge", "name": "Hand-Supported Tempo Reverse Lunge", "env": "bw", "category": "BW", "muscles": "Quads / Glutes", "equip": "Zero Equipment (Wall Opt)", "defaultSets": 4, "repRange": "10-16 / leg", "defaultReps": 12, "defaultKg": 0, "rest": 75, "partials": false, "cues": "Fingertips on wall for balance. Step smoothly back, lower over 3s, pause 2s just above floor, drive up cleanly through front heel with neutral spine.", "video": "https://www.youtube.com/watch?v=Ry-wqegeKlE"}, "bw_side_hip_abd": {"id": "bw_side_hip_abd", "name": "Side-Lying Straight-Leg Hip Abduction", "env": "bw", "category": "BW", "muscles": "Glute Medius / L5 Pelvic Stability", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "15-20 / side (2s Hold)", "defaultReps": 18, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Lie on side, head resting on bottom arm (C5-C7 neutral), bottom knee bent for stability. Lift straight top leg slightly UP and BACK (heel leading) without rolling hips; hold 2s at top.", "video": "https://www.youtube.com/watch?v=9dJVwNzbH7s"}, "bw_clamshells": {"id": "bw_clamshells", "name": "Bodyweight Clamshells (3s Tempo, 2s Hold)", "env": "bw", "category": "BW", "muscles": "Glute Medius / Hip External Rotators", "equip": "Zero Equipment (Floor)", "defaultSets": 3, "repRange": "18-25 / side", "defaultReps": 20, "defaultKg": 0, "rest": 60, "partials": false, "cues": "Head flat on bottom arm, knees bent 45°, hips stacked strictly vertical (don't roll backward). Squeeze outer glute for 2 full seconds at peak.", "video": "https://www.youtube.com/watch?v=39vuP5xozsI"}};
-const PROGRAM = [{"id": "day1", "short": "Day 1", "title": "Upper A", "subtitle": "Push, Pull, Upper Chest, Rear Delts & Arms", "warmup": "upper", "homeStyle": "Antagonist Supersets • ~35–40 min", "gymStyle": "Straight Sets • Machines + Cable + Bench", "bwStyle": "Antagonist Supersets • 100% Zero Equipment", "slots": [{"slotId": "d1_s1", "home": {"primary": "home_sa_floor_press", "swap": "home_banded_floor_press", "ss": "1A"}, "gym": {"primary": "gym_chest_press_machine", "swap": "gym_flat_db_press"}, "bw": {"primary": "bw_tempo_pushup", "swap": "bw_offset_pushup", "ss": "1A"}}, {"slotId": "d1_s2", "home": {"primary": "home_3pt_lat_row", "swap": "home_banded_3pt_row", "ss": "1B"}, "gym": {"primary": "gym_seated_row_machine", "swap": "gym_cs_incline_lat_row"}, "bw": {"primary": "bw_supine_floor_row", "swap": "bw_floor_lat_pull", "ss": "1B"}}, {"slotId": "d1_s3", "home": {"primary": "home_low_decline_pushup", "swap": "home_banded_pushup", "ss": "2A"}, "gym": {"primary": "gym_incline_db_press", "swap": "gym_low_high_cable_press"}, "bw": {"primary": "bw_pseudo_planche_pushup", "swap": "bw_knee_lean_pushup", "ss": "2A"}}, {"slotId": "d1_s4", "home": {"primary": "home_band_pull_aparts", "swap": "home_3pt_rear_delt_fly", "ss": "2B"}, "gym": {"primary": "gym_cable_face_pull", "swap": "gym_cs_rear_delt_fly"}, "bw": {"primary": "bw_wall_angels", "swap": "bw_prone_tw_raises", "ss": "2B"}}, {"slotId": "d1_s5", "home": {"primary": "home_wall_db_curl", "swap": "home_band_wall_curl", "ss": "3A"}, "gym": {"primary": "gym_bayesian_cable_curl", "swap": "gym_incline_db_curl"}, "bw": {"primary": "bw_leg_hook_curl", "swap": "bw_self_res_curl", "ss": "3A"}}, {"slotId": "d1_s6", "home": {"primary": "home_floor_tricep_ext", "swap": "home_band_tricep_pullapart", "ss": "3B"}, "gym": {"primary": "gym_cable_tricep_pushdown", "swap": "gym_bench_tricep_ext"}, "bw": {"primary": "bw_close_pushup", "swap": "bw_floor_tricep_ext", "ss": "3B"}}]}, {"id": "day2", "short": "Day 2", "title": "Lower A", "subtitle": "Quads, Knee-Flexion Hamstrings, Glutes & Core", "warmup": "lower", "homeStyle": "Antagonist Supersets • ~35–40 min", "gymStyle": "Straight Sets • Machines + Bench + Cable", "bwStyle": "Antagonist Supersets • 100% Zero Equipment", "slots": [{"slotId": "d2_s1", "home": {"primary": "home_bss", "swap": "home_heels_split_squat", "ss": "1A"}, "gym": {"primary": "gym_leg_extension", "swap": "gym_bench_bss"}, "bw": {"primary": "bw_tempo_split_squat", "swap": "bw_wall_sit", "ss": "1A"}}, {"slotId": "d2_s2", "home": {"primary": "home_slider_ham_curl", "swap": "home_eccentric_slider_curl", "ss": "1B"}, "gym": {"primary": "gym_standing_leg_curl", "swap": "gym_kickstand_rdl_alt"}, "bw": {"primary": "bw_hamstring_walkout", "swap": "bw_long_lever_sl_bridge", "ss": "1B"}}, {"slotId": "d2_s3", "home": {"primary": "home_sl_glute_bridge", "swap": "home_banded_glute_bridge", "ss": "2A"}, "gym": {"primary": "gym_sl_bench_hip_thrust", "swap": "gym_cable_pull_through"}, "bw": {"primary": "bw_sl_glute_bridge", "swap": "bw_frog_pump", "ss": "2A"}}, {"slotId": "d2_s4", "home": {"primary": "home_sl_calf_raise", "swap": "home_bw_tempo_calf", "ss": "2B"}, "gym": {"primary": "gym_sl_db_calf", "swap": "gym_cable_calf_raise"}, "bw": {"primary": "home_bw_tempo_calf", "swap": "bw_bent_knee_calf", "ss": "2B"}}, {"slotId": "d2_s5", "home": {"primary": "home_dead_bugs", "swap": "shared_bird_dogs", "ss": null}, "gym": {"primary": "gym_dead_bugs", "swap": "shared_side_plank"}, "bw": {"primary": "home_dead_bugs", "swap": "shared_bird_dogs", "ss": null}}]}, {"id": "day3", "short": "Day 3", "title": "Upper B", "subtitle": "Vertical Pull, Upper Chest, Mid-Back & Delts", "warmup": "upper", "homeStyle": "Antagonist Supersets • ~35–40 min", "gymStyle": "Straight Sets • Pulldown + Incline + Cable", "bwStyle": "Antagonist Supersets • 100% Zero Equipment", "slots": [{"slotId": "d3_s1", "home": {"primary": "home_floor_pullover", "swap": "home_3pt_lat_row", "ss": "1A"}, "gym": {"primary": "gym_lat_pulldown", "swap": "gym_bench_pullover"}, "bw": {"primary": "bw_floor_lat_pull", "swap": "bw_supine_floor_row", "ss": "1A"}}, {"slotId": "d3_s2", "home": {"primary": "home_deficit_pushup", "swap": "home_banded_floor_press", "ss": "1B"}, "gym": {"primary": "gym_incline_db_press", "swap": "gym_chest_press_machine"}, "bw": {"primary": "bw_pause_pushup", "swap": "bw_offset_pushup", "ss": "1B"}}, {"slotId": "d3_s3", "home": {"primary": "home_3pt_upperback_row", "swap": "home_banded_3pt_row", "ss": "2A"}, "gym": {"primary": "gym_cs_upperback_row", "swap": "gym_sa_cable_row"}, "bw": {"primary": "bw_supine_upperback_row", "swap": "bw_wall_angels", "ss": "2A"}}, {"slotId": "d3_s4", "home": {"primary": "home_band_lat_raise", "swap": "home_db_lat_raise", "ss": "2B"}, "gym": {"primary": "gym_cable_lat_raise", "swap": "gym_seated_db_lat_raise"}, "bw": {"primary": "bw_wall_iso_lat_raise", "swap": "bw_self_res_lat_raise", "ss": "2B"}}, {"slotId": "d3_s5", "home": {"primary": "home_3pt_rear_delt_fly", "swap": "home_band_pull_aparts", "ss": "3A"}, "gym": {"primary": "gym_cable_rear_delt_fly", "swap": "gym_cs_rear_delt_fly"}, "bw": {"primary": "bw_prone_tw_raises", "swap": "bw_wall_angels", "ss": "3A"}}, {"slotId": "d3_s6", "home": {"primary": "home_wall_hammer_curl", "swap": "home_band_wall_curl", "ss": "3B"}, "gym": {"primary": "gym_seated_hammer_curl", "swap": "gym_cable_hammer_curl"}, "bw": {"primary": "bw_leg_hook_curl", "swap": "bw_self_res_curl", "ss": "3B"}}, {"slotId": "d3_s7", "home": {"primary": "home_band_tricep_pullapart", "swap": "home_floor_tricep_ext", "ss": null}, "gym": {"primary": "gym_cable_tricep_pushdown", "swap": "gym_bench_tricep_kickback"}, "bw": {"primary": "bw_floor_tricep_ext", "swap": "bw_close_pushup", "ss": null}}]}, {"id": "day4", "short": "Day 4", "title": "Lower B", "subtitle": "Posterior Chain Hinge, Hamstrings, Quads & Hips", "warmup": "lower", "homeStyle": "Antagonist Supersets • ~35–40 min", "gymStyle": "Straight Sets • Cable + Leg Curl + DBs", "bwStyle": "Antagonist Supersets • 100% Zero Equipment", "slots": [{"slotId": "d4_s1", "home": {"primary": "home_kickstand_rdl", "swap": "home_sl_glute_bridge", "ss": "1A"}, "gym": {"primary": "gym_cable_pull_through", "swap": "gym_kickstand_rdl_alt"}, "bw": {"primary": "bw_sl_hip_hinge", "swap": "bw_sl_glute_bridge", "ss": "1A"}}, {"slotId": "d4_s2", "home": {"primary": "home_slider_rev_lunge", "swap": "home_heels_split_squat", "ss": "1B"}, "gym": {"primary": "gym_heels_goblet_squat", "swap": "gym_sl_leg_extension"}, "bw": {"primary": "bw_tempo_rev_lunge", "swap": "bw_tempo_split_squat", "ss": "1B"}}, {"slotId": "d4_s3", "home": {"primary": "home_eccentric_slider_curl", "swap": "home_long_lever_bridge", "ss": "2A"}, "gym": {"primary": "gym_standing_leg_curl_tempo", "swap": "gym_db_rdl"}, "bw": {"primary": "bw_long_lever_sl_bridge", "swap": "bw_hamstring_walkout", "ss": "2A"}}, {"slotId": "d4_s4", "home": {"primary": "home_clamshells", "swap": "home_standing_band_abd", "ss": "2B"}, "gym": {"primary": "gym_cable_hip_abduction", "swap": "gym_db_side_hip_abd"}, "bw": {"primary": "bw_side_hip_abd", "swap": "bw_clamshells", "ss": "2B"}}, {"slotId": "d4_s5", "home": {"primary": "shared_side_plank", "swap": "home_dead_bugs", "ss": "3A"}, "gym": {"primary": "shared_side_plank", "swap": "gym_dead_bugs"}, "bw": {"primary": "shared_side_plank", "swap": "home_dead_bugs", "ss": "3A"}}, {"slotId": "d4_s6", "home": {"primary": "shared_bird_dogs", "swap": "home_dead_bugs", "ss": "3B"}, "gym": {"primary": "shared_bird_dogs", "swap": "gym_dead_bugs"}, "bw": {"primary": "shared_bird_dogs", "swap": "home_dead_bugs", "ss": "3B"}}]}];
+const PROGRAM = [{"id": "day1", "short": "Day 1", "title": "Upper A", "subtitle": "Push, Pull, Upper Chest, Rear Delts & Arms", "warmup": "upper", "homeStyle": "Antagonist Supersets • ~35–40 min", "gymStyle": "Straight Sets • Machines + Cable + Bench", "bwStyle": "Antagonist Supersets • 100% Zero Equipment", "slots": [{"slotId": "d1_s1", "home": {"primary": "home_sa_floor_press", "swap": "home_banded_floor_press", "ss": "1A"}, "gym": {"primary": "gym_chest_press_machine", "swap": "gym_flat_db_press"}, "bw": {"primary": "bw_tempo_pushup", "swap": "bw_offset_pushup", "ss": "1A"}}, {"slotId": "d1_s2", "home": {"primary": "home_3pt_lat_row", "swap": "home_banded_3pt_row", "ss": "1B"}, "gym": {"primary": "gym_seated_row_machine", "swap": "gym_cs_incline_lat_row"}, "bw": {"primary": "bw_supine_floor_row", "swap": "bw_floor_lat_pull", "ss": "1B"}}, {"slotId": "d1_s3", "home": {"primary": "home_low_decline_pushup", "swap": "home_banded_pushup", "ss": "2A"}, "gym": {"primary": "gym_incline_db_press", "swap": "gym_low_high_cable_press"}, "bw": {"primary": "bw_pseudo_planche_pushup", "swap": "bw_knee_lean_pushup", "ss": "2A"}}, {"slotId": "d1_s4", "home": {"primary": "home_band_pull_aparts", "swap": "home_3pt_rear_delt_fly", "ss": "2B"}, "gym": {"primary": "gym_cable_face_pull", "swap": "gym_cs_rear_delt_fly"}, "bw": {"primary": "bw_wall_angels", "swap": "bw_prone_tw_raises", "ss": "2B"}}, {"slotId": "d1_s5", "home": {"primary": "home_wall_db_curl", "swap": "home_band_wall_curl", "ss": "3A"}, "gym": {"primary": "gym_bayesian_cable_curl", "swap": "gym_incline_db_curl"}, "bw": {"primary": "bw_leg_hook_curl", "swap": "bw_self_res_curl", "ss": "3A"}}, {"slotId": "d1_s6", "home": {"primary": "home_floor_tricep_ext", "swap": "home_band_tricep_pullapart", "ss": "3B"}, "gym": {"primary": "gym_cable_tricep_pushdown", "swap": "gym_bench_tricep_ext"}, "bw": {"primary": "bw_close_pushup", "swap": "bw_floor_tricep_ext", "ss": "3B"}}]}, {"id": "day2", "short": "Day 2", "title": "Lower A", "subtitle": "Quads, Knee-Flexion Hamstrings, Glutes & Core", "warmup": "lower", "homeStyle": "Antagonist Supersets • ~35–40 min", "gymStyle": "Straight Sets • Machines + Bench + Cable", "bwStyle": "Antagonist Supersets • 100% Zero Equipment", "slots": [{"slotId": "d2_s1", "home": {"primary": "home_bss", "swap": "home_heels_split_squat", "ss": "1A"}, "gym": {"primary": "gym_leg_extension", "swap": "gym_bench_bss"}, "bw": {"primary": "bw_tempo_split_squat", "swap": "bw_wall_sit", "ss": "1A"}}, {"slotId": "d2_s2", "home": {"primary": "home_slider_ham_curl", "swap": "home_eccentric_slider_curl", "ss": "1B"}, "gym": {"primary": "gym_standing_leg_curl", "swap": "gym_kickstand_rdl_alt"}, "bw": {"primary": "bw_hamstring_walkout", "swap": "bw_long_lever_sl_bridge", "ss": "1B"}}, {"slotId": "d2_s3", "home": {"primary": "home_sl_glute_bridge", "swap": "home_banded_glute_bridge", "ss": "2A"}, "gym": {"primary": "gym_sl_bench_hip_thrust", "swap": "gym_cable_pull_through"}, "bw": {"primary": "bw_sl_glute_bridge", "swap": "bw_frog_pump", "ss": "2A"}}, {"slotId": "d2_s4", "home": {"primary": "home_sl_calf_raise", "swap": "home_bw_tempo_calf", "ss": "2B"}, "gym": {"primary": "gym_sl_db_calf", "swap": "gym_cable_calf_raise"}, "bw": {"primary": "home_bw_tempo_calf", "swap": "bw_bent_knee_calf", "ss": "2B"}}, {"slotId": "d2_s5", "home": {"primary": "home_dead_bugs", "swap": "shared_bird_dogs", "ss": null}, "gym": {"primary": "gym_dead_bugs", "swap": "shared_side_plank"}, "bw": {"primary": "home_dead_bugs", "swap": "shared_bird_dogs", "ss": null}}]}, {"id": "day3", "short": "Day 3", "title": "Upper B", "subtitle": "Vertical Pull, Upper Chest, Mid-Back & Delts", "warmup": "upper", "homeStyle": "Antagonist Supersets • ~35–40 min", "gymStyle": "Straight Sets • Pulldown + Incline + Cable", "bwStyle": "Antagonist Supersets • 100% Zero Equipment", "slots": [{"slotId": "d3_s1", "home": {"primary": "home_floor_pullover", "swap": "home_3pt_lat_row", "ss": "1A"}, "gym": {"primary": "gym_lat_pulldown", "swap": "gym_bench_pullover"}, "bw": {"primary": "bw_floor_lat_pull", "swap": "bw_supine_floor_row", "ss": "1A"}}, {"slotId": "d3_s2", "home": {"primary": "home_deficit_pushup", "swap": "home_banded_floor_press", "ss": "1B"}, "gym": {"primary": "gym_incline_db_press", "swap": "gym_chest_press_machine"}, "bw": {"primary": "bw_pause_pushup", "swap": "bw_offset_pushup", "ss": "1B"}}, {"slotId": "d3_s3", "home": {"primary": "home_3pt_upperback_row", "swap": "home_band_pull_aparts", "ss": "2A"}, "gym": {"primary": "gym_cs_upperback_row", "swap": "gym_sa_cable_row"}, "bw": {"primary": "bw_supine_upperback_row", "swap": "bw_prone_tw_raises", "ss": "2A"}}, {"slotId": "d3_s4", "home": {"primary": "home_band_lat_raise", "swap": "home_db_lat_raise", "ss": "2B"}, "gym": {"primary": "gym_cable_lat_raise", "swap": "gym_seated_db_lat_raise"}, "bw": {"primary": "bw_wall_iso_lat_raise", "swap": "bw_self_res_lat_raise", "ss": "2B"}}, {"slotId": "d3_s5", "home": {"primary": "home_3pt_rear_delt_fly", "swap": "home_band_pull_aparts", "ss": "3A"}, "gym": {"primary": "gym_cable_rear_delt_fly", "swap": "gym_cs_rear_delt_fly"}, "bw": {"primary": "bw_prone_tw_raises", "swap": "bw_wall_angels", "ss": "3A"}}, {"slotId": "d3_s6", "home": {"primary": "home_wall_hammer_curl", "swap": "home_band_wall_curl", "ss": "3B"}, "gym": {"primary": "gym_seated_hammer_curl", "swap": "gym_cable_hammer_curl"}, "bw": {"primary": "bw_leg_hook_curl", "swap": "bw_self_res_curl", "ss": "3B"}}, {"slotId": "d3_s7", "home": {"primary": "home_band_tricep_pullapart", "swap": "home_floor_tricep_ext", "ss": null}, "gym": {"primary": "gym_cable_tricep_pushdown", "swap": "gym_bench_tricep_kickback"}, "bw": {"primary": "bw_floor_tricep_ext", "swap": "bw_close_pushup", "ss": null}}]}, {"id": "day4", "short": "Day 4", "title": "Lower B", "subtitle": "Posterior Chain Hinge, Hamstrings, Quads & Hips", "warmup": "lower", "homeStyle": "Antagonist Supersets • ~35–40 min", "gymStyle": "Straight Sets • Cable + Leg Curl + DBs", "bwStyle": "Antagonist Supersets • 100% Zero Equipment", "slots": [{"slotId": "d4_s1", "home": {"primary": "home_kickstand_rdl", "swap": "home_long_lever_bridge", "ss": "1A"}, "gym": {"primary": "gym_cable_pull_through", "swap": "gym_kickstand_rdl_alt"}, "bw": {"primary": "bw_sl_hip_hinge", "swap": "bw_long_lever_sl_bridge", "ss": "1A"}}, {"slotId": "d4_s2", "home": {"primary": "home_slider_rev_lunge", "swap": "home_heels_split_squat", "ss": "1B"}, "gym": {"primary": "gym_heels_goblet_squat", "swap": "gym_sl_leg_extension"}, "bw": {"primary": "bw_tempo_rev_lunge", "swap": "bw_tempo_split_squat", "ss": "1B"}}, {"slotId": "d4_s3", "home": {"primary": "home_eccentric_slider_curl", "swap": "home_long_lever_bridge", "ss": "2A"}, "gym": {"primary": "gym_standing_leg_curl_tempo", "swap": "gym_db_rdl"}, "bw": {"primary": "bw_long_lever_sl_bridge", "swap": "bw_hamstring_walkout", "ss": "2A"}}, {"slotId": "d4_s4", "home": {"primary": "home_clamshells", "swap": "home_standing_band_abd", "ss": "2B"}, "gym": {"primary": "gym_cable_hip_abduction", "swap": "gym_db_side_hip_abd"}, "bw": {"primary": "bw_side_hip_abd", "swap": "bw_clamshells", "ss": "2B"}}, {"slotId": "d4_s5", "home": {"primary": "shared_side_plank", "swap": "home_dead_bugs", "ss": "3A"}, "gym": {"primary": "shared_side_plank", "swap": "gym_dead_bugs"}, "bw": {"primary": "shared_side_plank", "swap": "home_dead_bugs", "ss": "3A"}}, {"slotId": "d4_s6", "home": {"primary": "shared_bird_dogs", "swap": "home_dead_bugs", "ss": "3B"}, "gym": {"primary": "shared_bird_dogs", "swap": "gym_dead_bugs"}, "bw": {"primary": "shared_bird_dogs", "swap": "home_dead_bugs", "ss": "3B"}}]}];
 
 const GENERIC_SPINE_CUES = 'Custom exercise (general C5-C7 & L5 checklist): Keep chin gently tucked, shoulders depressed away from ears, ribs stacked over pelvis (no lumbar rounding or overarching), and stop immediately if any sharp pain or radiating tingling occurs.';
 
@@ -826,7 +810,7 @@ let state = {
   draft: loadJSON(STORAGE_KEYS.draft, null),
   customEx: loadJSON(STORAGE_KEYS.customEx, {}),
   slotOverrides: loadJSON(STORAGE_KEYS.slotOverrides, {}),
-  prefs: Object.assign({ deload: false, lastLocation: 'gym', progMetric: 'weight', soundOn: true, soundMode: null, lastBackupAt: null }, loadJSON(STORAGE_KEYS.prefs, {})),
+  prefs: Object.assign({ deload: false, lastLocation: 'gym', progMetric: 'weight', soundOn: true, lastBackupAt: null }, loadJSON(STORAGE_KEYS.prefs, {})),
   histFilter: 'all',
   progEnv: 'all',
   expandedHist: {},
@@ -858,11 +842,7 @@ function ensureDraftUids() {
 ensureDraftUids();
 
 // Timestamp-based timers
-if (!state.prefs.soundMode) {
-  state.prefs.soundMode = state.prefs.soundOn === false ? 'mute' : 'tone';
-}
-
-let restTimer = { endAt: null, pausedSec: 0, label: 'Rest Timer', running: false, overtime: false, overtimeSince: null, interval: null };
+let restTimer = { endAt: null, pausedSec: 0, running: false, overtime: false, overtimeSince: null, interval: null };
 let sessionClockInterval = null;
 // Hold timers keyed by item.uid: { target, phase: 'idle'|'prep'|'hold', endAt, pausedSec, sideStep: 1|2, interval }
 let holdTimers = {};
@@ -986,110 +966,26 @@ function unlockAudio() {
     } catch (e) {}
   }
 }
-['touchstart', 'click'].forEach(ev => window.addEventListener(ev, unlockAudio, { passive: true }));
+// ['touchstart', 'click'].forEach(ev => window.addEventListener(ev, unlockAudio, { passive: true }));
 
 function playShortBeep(freq = 720, dur = 0.09) {
-  if ((state.prefs.soundMode || 'tone') === 'mute') return;
-  try {
-    const Ctx = window.AudioContext || window.webkitAudioContext;
-    if (!Ctx) return;
-    if (!sharedAudioCtx) sharedAudioCtx = new Ctx();
-    const ctx = sharedAudioCtx;
-    if (ctx.state === 'suspended') ctx.resume();
-    const osc = ctx.createOscillator();
-    const gain = ctx.createGain();
-    osc.type = 'sine';
-    osc.frequency.setValueAtTime(freq, ctx.currentTime);
-    gain.gain.setValueAtTime(0.001, ctx.currentTime);
-    gain.gain.exponentialRampToValueAtTime(0.35, ctx.currentTime + 0.01);
-    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
-    osc.connect(gain); gain.connect(ctx.destination);
-    osc.start(ctx.currentTime); osc.stop(ctx.currentTime + dur + 0.02);
-  } catch (e) {}
+  return;
 }
 
 function playLoudAlarm() {
-  if ((state.prefs.soundMode || 'tone') === 'mute') return;
-  initAlarmAudio();
-  try { if (navigator.vibrate) navigator.vibrate([260, 120, 260, 120, 420]); } catch (e) {}
-  let playedMedia = false;
-  if (loudAlarmAudioEl) {
-    try {
-      loudAlarmAudioEl.pause();
-      loudAlarmAudioEl.currentTime = 0;
-      loudAlarmAudioEl.volume = 1.0;
-      const p = loudAlarmAudioEl.play();
-      playedMedia = true;
-      if (p && typeof p.catch === 'function') p.catch(() => playWebAudioAlarm());
-    } catch (e) { playedMedia = false; }
-  }
-  if (!playedMedia) playWebAudioAlarm();
+  return;
 }
 
 function playWebAudioAlarm() {
-  try {
-    const Ctx = window.AudioContext || window.webkitAudioContext;
-    if (!Ctx) return;
-    if (!sharedAudioCtx) sharedAudioCtx = new Ctx();
-    const ctx = sharedAudioCtx;
-    if (ctx.state === 'suspended') ctx.resume();
-    const comp = ctx.createDynamicsCompressor();
-    comp.connect(ctx.destination);
-    [{ start: 0.0, dur: 0.22, freq: 980 }, { start: 0.3, dur: 0.22, freq: 980 }, { start: 0.6, dur: 0.5, freq: 1175 }].forEach(t => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'sawtooth';
-      osc.frequency.setValueAtTime(t.freq, ctx.currentTime + t.start);
-      gain.gain.setValueAtTime(0.001, ctx.currentTime + t.start);
-      gain.gain.exponentialRampToValueAtTime(0.85, ctx.currentTime + t.start + 0.015);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + t.start + t.dur);
-      osc.connect(gain); gain.connect(comp);
-      osc.start(ctx.currentTime + t.start); osc.stop(ctx.currentTime + t.start + t.dur + 0.02);
-    });
-  } catch (e) {}
-}
-
-function triggerTimerAlert() {
-  const mode = state.prefs.soundMode || 'tone';
-  if (mode === 'mute') return;
-  try { if (navigator.vibrate) navigator.vibrate([260, 120, 260, 120, 420]); } catch (e) {}
-  if (mode === 'tone') playWebAudioAlarm(); // Music-friendly: avoids pausing Spotify/Apple Music on iOS
-  else playLoudAlarm();
+  return;
 }
 
 function updateSoundIcons() {
-  const mode = state.prefs.soundMode || 'tone';
-  const icon = mode === 'mute' ? '🔇' : (mode === 'loud' ? '📢' : '🔊');
-  const title = mode === 'mute'
-    ? 'Sound: Muted (tap to switch to Music-Friendly Tone)'
-    : mode === 'loud'
-      ? 'Sound: Loud WAV Alarm (tap to mute)'
-      : 'Sound: Music-Friendly Tone (tap for Loud WAV Alarm)';
-  ['btnTestAlarm', 'btnSessionSound'].forEach(id => {
-    const el = document.getElementById(id);
-    if (el) { el.textContent = icon; el.title = title; }
-  });
-}
-
-function cycleSoundMode() {
-  const order = ['tone', 'loud', 'mute'];
-  const cur = state.prefs.soundMode || 'tone';
-  const next = order[(order.indexOf(cur) + 1) % order.length];
-  state.prefs.soundMode = next;
-  state.prefs.soundOn = next !== 'mute';
-  saveJSON(STORAGE_KEYS.prefs, state.prefs);
-  updateSoundIcons();
-  if (next === 'tone') {
-    unlockAudio();
-    playWebAudioAlarm();
-    showToast('Timer: Music-Friendly Tone 🔊');
-  } else if (next === 'loud') {
-    unlockAudio();
-    playLoudAlarm();
-    showToast('Timer: Loud WAV Alarm 📢', true);
-  } else {
-    showToast('Timer alert muted 🔇');
-  }
+  const icon = state.prefs.soundOn ? '🔊' : '🔇';
+  const b1 = document.getElementById('btnTestAlarm');
+  const b2 = document.getElementById('btnSessionSound');
+  if (b1) b1.textContent = icon;
+  if (b2) b2.textContent = icon;
 }
 
 // ---- Storage & Helpers ----
@@ -1097,35 +993,8 @@ function loadJSON(key, fallback) {
   try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
   catch (e) { return fallback; }
 }
-let _lastSaveWarnAt = 0;
 function saveJSON(key, val) {
-  try {
-    localStorage.setItem(key, JSON.stringify(val));
-    return true;
-  } catch (e) {
-    if (Date.now() - _lastSaveWarnAt > 5000) {
-      _lastSaveWarnAt = Date.now();
-      showToast('Storage full or blocked — export a JSON backup!', true);
-    }
-    return false;
-  }
-}
-
-function escapeHtml(str) {
-  return String(str === undefined || str === null ? '' : str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
-}
-
-function safeHttpUrl(url) {
-  if (!url || typeof url !== 'string') return '';
-  try {
-    const u = new URL(url.trim());
-    return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '';
-  } catch (e) { return ''; }
+  try { localStorage.setItem(key, JSON.stringify(val)); } catch (e) {}
 }
 
 function showToast(msg, isAlarm = false) {
@@ -1163,28 +1032,7 @@ function openConfirm({ title, message, confirmText = 'Confirm', danger = true, o
 
 function getAllExercises() { return Object.assign({}, BASE_EXERCISES, state.customEx); }
 function getExerciseById(id) { return getAllExercises()[id] || null; }
-function getExerciseSafe(id, fallbackName = null) {
-  const ex = getExerciseById(id);
-  if (ex) return ex;
-  return {
-    id: id || 'unknown', name: fallbackName || id || 'Custom Exercise',
-    env: 'all', category: 'Custom', muscles: 'Custom', equip: 'Custom',
-    defaultSets: 3, repRange: '10-15', defaultReps: 12, defaultKg: 0,
-    rest: 75, partials: false, cues: GENERIC_SPINE_CUES, video: ''
-  };
-}
-function getResolvedExercise(item) {
-  if (!item) return getExerciseSafe('unknown');
-  const base = getExerciseSafe(item.exId, item.fallbackName);
-  return item.overrides ? Object.assign({}, base, item.overrides) : base;
-}
-function slugifyId(name) {
-  const base = name.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 32);
-  let hash = 5381;
-  for (let i = 0; i < name.length; i++) hash = ((hash << 5) + hash) ^ name.charCodeAt(i);
-  const suffix = (hash >>> 0).toString(36).slice(0, 6);
-  return 'custom_' + (base ? base + '_' : '') + suffix;
-}
+function slugifyId(name) { return 'custom_' + name.toLowerCase().replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '').slice(0, 42); }
 function makeUid() { return 'uid_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7); }
 
 function getDraftItemByUid(uid) {
@@ -1215,9 +1063,8 @@ function getLocMeta(loc) {
 }
 
 function getVideoInfo(ex) {
-  const safe = safeHttpUrl(ex && ex.video);
-  if (safe) return { url: safe, isSearch: false };
-  const q = encodeURIComponent(`${(ex && ex.name) || 'exercise'} proper form tutorial`);
+  if (ex.video && ex.video.trim()) return { url: ex.video.trim(), isSearch: false };
+  const q = encodeURIComponent(`${ex.name} proper form tutorial`);
   return { url: `https://www.youtube.com/results?search_query=${q}`, isSearch: true };
 }
 
@@ -1233,8 +1080,7 @@ function parseTopOfRepRange(repRange) {
 }
 
 function isReadyToProgress(ex, prev, isDeload) {
-  const minSets = Math.max(2, (ex && ex.defaultSets) || 3);
-  if (isDeload || !prev || !prev.sets || prev.sets.length < minSets) return false;
+  if (isDeload || !prev || !prev.sets || prev.sets.length < 2) return false;
   const top = parseTopOfRepRange(ex.repRange);
   if (!top) return false;
   return prev.sets.every(s => Number(s.reps) >= top);
@@ -1247,9 +1093,6 @@ function fmtMMSS(sec) {
 
 function fmtDate(iso) {
   return new Date(iso).toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' });
-}
-function fmtShortDate(iso) {
-  return new Date(iso).toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
 }
 
 function getPreviousForExercise(exId, preferNonDeload = false) {
@@ -1318,15 +1161,14 @@ function buildSession(dayId, location) {
     const cfg = slot[location];
     const activeExId = getSlotDefaultExId(dayId, slot, location);
     const swapExId = cfg.swap === activeExId ? cfg.primary : cfg.swap;
-    const ex = getExerciseSafe(activeExId);
+    const ex = getExerciseById(activeExId);
     const prev = getPreviousForExercise(activeExId, !deload);
 
     return {
       uid: makeUid(),
       slotId: slot.slotId,
       exId: activeExId,
-      fallbackName: ex.name,
-      altExId: swapExId === activeExId ? null : swapExId,
+      altExId: swapExId,
       ss: (location === 'home' || location === 'bw') ? (cfg.ss || null) : null,
       band: location === 'bw' ? 'None' : (prev ? prev.band : (ex.category === 'Band' ? 'Med' : 'None')),
       note: '',
@@ -1334,7 +1176,7 @@ function buildSession(dayId, location) {
     };
   });
 
-  return { id: 'sess_' + Date.now(), dayId, dayTitle: `${day.short}: ${day.title}`, location, deload, startedAt: Date.now(), restEndAt: null, restLabel: null, warmups, exercises };
+  return { id: 'sess_' + Date.now(), dayId, dayTitle: `${day.short}: ${day.title}`, location, deload, startedAt: Date.now(), restEndAt: null, warmups, exercises };
 }
 
 // ---- Home Dashboard ----
@@ -1437,16 +1279,16 @@ function renderLocModalPreview() {
 
   document.getElementById('locPreviewList').innerHTML = day.slots.map((sl, idx) => {
     const exId = getSlotDefaultExId(day.id, sl, loc);
-    const ex = getExerciseSafe(exId);
+    const ex = getExerciseById(exId);
     const swapEx = getExerciseById(sl[loc].swap === exId ? sl[loc].primary : sl[loc].swap);
     const ssTag = (loc === 'home' || loc === 'bw') && sl[loc].ss ? `${sl[loc].ss} ` : `${idx + 1}. `;
     return `
       <div class="preview-item">
         <div style="min-width:0;">
-          <div style="font-weight:600;color:var(--text);">${escapeHtml(ssTag + ex.name)}</div>
-          <div style="font-size:11px;color:var(--text-dim);">⇄ Swap: ${escapeHtml(swapEx ? swapEx.name : 'Custom')}</div>
+          <div style="font-weight:600;color:var(--text);">${ssTag}${ex.name}</div>
+          <div style="font-size:11px;color:var(--text-dim);">⇄ Swap: ${swapEx ? swapEx.name : 'Custom'}</div>
         </div>
-        <span class="pill" style="height:fit-content;">${escapeHtml(ex.category)}</span>
+        <span class="pill" style="height:fit-content;">${ex.category}</span>
       </div>
     `;
   }).join('');
@@ -1463,7 +1305,6 @@ function showActiveWorkout() {
   ensureDraftUids();
   updateSoundIcons();
   state.reorderMode = false;
-  document.body.classList.add('in-session');
   document.getElementById('mainTopbar').classList.add('hidden');
   document.getElementById('workout-home').classList.add('hidden');
   document.getElementById('workout-active').classList.remove('hidden');
@@ -1473,28 +1314,15 @@ function showActiveWorkout() {
 
   if (state.draft && state.draft.restEndAt) {
     const rem = Math.ceil((state.draft.restEndAt - Date.now()) / 1000);
-    const lbl = state.draft.restLabel || 'Rest Timer';
-    if (rem > 0) startRestTimer(rem, state.draft.restEndAt, lbl);
+    if (rem > 0) startRestTimer(rem, state.draft.restEndAt);
     else {
       state.draft.restEndAt = null;
-      state.draft.restLabel = null;
       saveJSON(STORAGE_KEYS.draft, state.draft);
     }
   }
 }
 
-function minimizeActiveWorkout() {
-  // Keeps state.draft and any running rest timer alive while viewing Home
-  document.body.classList.remove('in-session');
-  document.getElementById('mainTopbar').classList.remove('hidden');
-  document.getElementById('workout-active').classList.add('hidden');
-  document.getElementById('workout-home').classList.remove('hidden');
-  state.reorderMode = false;
-  renderHome();
-}
-
 function hideActiveWorkout() {
-  document.body.classList.remove('in-session');
   document.getElementById('mainTopbar').classList.remove('hidden');
   document.getElementById('workout-active').classList.add('hidden');
   document.getElementById('workout-home').classList.remove('hidden');
@@ -1554,7 +1382,7 @@ function renderWarmupCard() {
   `;
 }
 
-// Find superset partner item if present
+// Find superset partner UID if present
 function findSupersetPartner(item) {
   if (!item.ss || !state.draft) return null;
   const grp = item.ss.slice(0, -1);
@@ -1563,19 +1391,12 @@ function findSupersetPartner(item) {
   return partner || null;
 }
 
-// Only treat as a superset transition if the partner still has uncompleted sets
-function hasActiveSupersetTransition(item) {
-  if (!item.ss || !item.ss.endsWith('A')) return null;
-  const partner = findSupersetPartner(item);
-  return (partner && partner.sets.some(s => !s.done)) ? partner : null;
-}
-
 // Render a SINGLE exercise card (enables targeted DOM updates without scroll jumps!)
 function buildExerciseCardHTML(item, idx) {
   const s = state.draft;
   const uid = item.uid;
-  const ex = getResolvedExercise(item);
-  const altEx = (item.altExId && item.altExId !== item.exId) ? getExerciseById(item.altExId) : null;
+  const ex = getExerciseById(item.exId);
+  const altEx = item.altExId ? getExerciseById(item.altExId) : null;
   const prev = getPreviousForExercise(item.exId, !s.deload);
   const isBwMode = s.location === 'bw';
   const isHold = !!ex.isHold;
@@ -1583,17 +1404,12 @@ function buildExerciseCardHTML(item, idx) {
   const isCustom = ex.category === 'Custom';
   const doneCount = item.sets.filter(st => st.done).length;
   const allDone = item.sets.length > 0 && doneCount === item.sets.length;
-  const partner = findSupersetPartner(item);
 
   let ssClass = '';
   if (item.ss) {
     ssClass = isBwMode
       ? (item.ss.endsWith('A') ? 'bw-ss-a' : 'bw-ss-b')
       : (item.ss.endsWith('A') ? 'ss-a' : 'ss-b');
-    if (partner) {
-      if (s.exercises[idx + 1] && s.exercises[idx + 1].uid === partner.uid) ssClass += ' ss-join-bottom';
-      if (s.exercises[idx - 1] && s.exercises[idx - 1].uid === partner.uid) ssClass += ' ss-join-top';
-    }
   }
   const numLabel = item.ss ? `Superset ${item.ss}` : `${idx + 1}.`;
 
@@ -1605,8 +1421,8 @@ function buildExerciseCardHTML(item, idx) {
       <div id="excard_${uid}" data-uid="${uid}" class="ex-card ${ssClass} collapsed-done" onclick="expandCard('${uid}')">
         <div class="collapsed-row">
           <div class="collapsed-left">
-            <div class="collapsed-title"><span style="color:var(--accent);">✓</span> <span>${escapeHtml(numLabel + ' ' + ex.name)}</span></div>
-            <div class="collapsed-meta">${doneCount}/${item.sets.length} sets done • Top: ${escapeHtml(summaryLoad)}${item.band && item.band !== 'None' ? ' (+' + escapeHtml(item.band) + ')' : ''}</div>
+            <div class="collapsed-title"><span style="color:var(--accent);">✓</span> <span>${numLabel} ${ex.name}</span></div>
+            <div class="collapsed-meta">${doneCount}/${item.sets.length} sets done • Top: ${summaryLoad}${item.band && item.band !== 'None' ? ' (+' + item.band + ')' : ''}</div>
           </div>
           <span class="pill green">Expand ▾</span>
         </div>
@@ -1618,8 +1434,8 @@ function buildExerciseCardHTML(item, idx) {
   const targetRirText = s.deload ? '3–4 RIR' : '1–2 RIR';
   const vid = getVideoInfo(ex);
   const readyProg = isReadyToProgress(ex, prev, s.deload);
-  const activeTransitionPartner = hasActiveSupersetTransition(item);
-  const isSupersetA = !!activeTransitionPartner;
+  const partner = findSupersetPartner(item);
+  const isSupersetA = !!(item.ss && item.ss.endsWith('A') && partner);
   const effRest = isSupersetA ? 30 : (ex.rest || 90);
 
   let swapLabel = isBwMode ? 'Zero-Equip Alt' : 'Home Alt';
@@ -1634,7 +1450,7 @@ function buildExerciseCardHTML(item, idx) {
   // Band selector: auto-open ONLY for Band exercises or if a band is already selected; otherwise opt-in pill
   const showBand = s.location === 'home' && (ex.category === 'Band' || (item.band && item.band !== 'None') || !!state.showBandRow[uid]);
 
-  // Isometric hold timer box with 3s Get Ready prep, real pause/resume & unilateral Side 1 / Side 2 support
+  // Isometric hold timer box with 3s Get Ready prep & unilateral Side 1 / Side 2 support
   const presets = ex.holdPresets || [25, 30, 40];
   const defaultHoldSec = presets[1] || presets[0] || 30;
   const ht = holdTimers[uid] || { target: defaultHoldSec, phase: 'idle', endAt: null, pausedSec: defaultHoldSec, sideStep: 1 };
@@ -1643,25 +1459,19 @@ function buildExerciseCardHTML(item, idx) {
     : ht.pausedSec;
   const isPrep = ht.phase === 'prep';
   const isHoldActive = ht.phase === 'prep' || ht.phase === 'hold';
-  const isPausedMidHold = !isHoldActive && ht.pausedSec > 0 && ht.pausedSec < ht.target;
   const sideLabel = isUni ? (ht.sideStep === 2 ? ' • Side 2' : ' • Side 1') : '';
-  const startLabel = isHoldActive
-    ? 'Pause'
-    : isPausedMidHold
-      ? 'Resume (3s)'
-      : (isUni && ht.sideStep === 2 ? 'Start Side 2' : 'Start (3s prep)');
+  const startLabel = isHoldActive ? 'Stop' : (isUni && ht.sideStep === 2 ? 'Start Side 2' : 'Start (3s prep)');
 
   const holdHtml = isHold ? `
     <div class="hold-box ${isPrep ? 'prep' : ''}">
       <div>
         <div style="font-size:10px;font-weight:700;color:${isPrep ? 'var(--amber)' : 'var(--blue)'};text-transform:uppercase;" id="holdLbl_${uid}">
-          ${isPrep ? 'Get Ready!' : (isPausedMidHold ? 'Paused' : 'Hold Timer') + sideLabel}
+          ${isPrep ? 'Get Ready!' : 'Hold Timer' + sideLabel}
         </div>
         <div class="hold-time" id="holdClock_${uid}">${isPrep ? '00:0' + holdRem : fmtMMSS(holdRem)}</div>
       </div>
       <div class="hold-controls">
         ${!isHoldActive ? presets.map(sec => `<button class="btn btn-sm ${ht.target === sec ? 'btn-blue' : ''}" onclick="setHoldTarget('${uid}',${sec})">${sec}s</button>`).join('') : ''}
-        ${isPausedMidHold ? `<button class="btn btn-sm" onclick="setHoldTarget('${uid}',${ht.target})">Reset</button>` : ''}
         ${isPrep ? `<button class="btn btn-sm" onclick="skipHoldPrep('${uid}')">Go Now</button>` : ''}
         <button class="btn ${isHoldActive ? 'btn-danger' : 'btn-blue'} btn-sm" onclick="toggleHoldTimer('${uid}')">${startLabel}</button>
       </div>
@@ -1677,27 +1487,27 @@ function buildExerciseCardHTML(item, idx) {
       <div class="ex-head">
         <div class="ex-name-wrap">
           <div style="font-size:11px;font-weight:700;color:${accentColor};margin-bottom:2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-            <span>${escapeHtml(numLabel)} • ${escapeHtml(ex.muscles || 'Custom')}</span>
-            ${allDone ? `<span class="pill green clickable" style="padding:2px 8px;font-size:10.5px;" onclick="collapseCard('${uid}')">✓ Done • Collapse ▴</span>` : ''}
+            <span>${numLabel} • ${ex.muscles || 'Custom'}</span>
+            ${allDone ? `<span class="pill green clickable" style="padding:1px 6px;font-size:10px;" onclick="collapseCard('${uid}')">✓ Done • Collapse ▴</span>` : ''}
           </div>
-          <h3 class="ex-name">${escapeHtml(ex.name)}</h3>
+          <h3 class="ex-name">${ex.name}</h3>
         </div>
         <div class="ex-actions">
-          <a class="btn-icon ${vid.isSearch ? 'yt-search' : 'yt'}" href="${escapeAttr(vid.url)}" target="_blank" rel="noopener" title="${vid.isSearch ? 'Search YouTube for Form Tutorial' : 'Watch Verified Form Video'}">${vid.isSearch ? '🔎' : '▶'}</a>
+          <a class="btn-icon ${vid.isSearch ? 'yt-search' : 'yt'}" href="${vid.url}" target="_blank" rel="noopener" title="${vid.isSearch ? 'Search YouTube for Form Tutorial' : 'Watch Verified Form Video'}">${vid.isSearch ? '🔎' : '▶'}</a>
           <button class="btn-icon ${cuesOpen ? 'active' : ''}" onclick="toggleCues('${uid}')" title="Spine-Safe Form Cues">i</button>
           <button class="btn-icon" onclick="openEditModal('${uid}')" title="Free-Edit / Change Exercise">✎</button>
-          <button class="btn-icon" onclick="startRestTimer(${effRest}, null, '${isSupersetA ? 'Transition → ' + escapeAttr(activeTransitionPartner.ss) : 'Rest Timer'}')" title="Start Rest Timer">⏱</button>
+          <button class="btn-icon" onclick="startRestTimer(${effRest})" title="Start Rest Timer">⏱</button>
         </div>
       </div>
 
       <div class="pill-row">
-        <span class="pill">${escapeHtml(ex.equip || ex.category)}</span>
-        <span class="pill blue">${item.sets.length} × ${escapeHtml(ex.repRange || '10-15')}</span>
+        <span class="pill">${ex.equip || ex.category}</span>
+        <span class="pill blue">${item.sets.length} × ${ex.repRange || '10-15'}</span>
         ${isUni ? `<span class="pill amber" title="Complete both Left & Right sides before ticking">L + R</span>` : ''}
         <span class="pill ${s.deload ? 'purple' : 'green'}">${targetRirText}</span>
         <span class="pill">${isSupersetA ? 'Trans ' + effRest + 's' : 'Rest ' + effRest + 's'}</span>
         ${readyProg ? `<span class="pill green clickable" onclick="showToast('Hit top of rep range last session — add weight, tougher band, or slower tempo!')">↑ Progress!</span>` : ''}
-        ${partner ? `<span class="pill blue clickable" onclick="jumpToExercise('${partner.uid}')">${item.ss.endsWith('A') ? '↓ Pair ' + escapeHtml(partner.ss) : '↑ Pair ' + escapeHtml(partner.ss)}</span>` : ''}
+        ${partner ? `<span class="pill blue clickable" onclick="jumpToExercise('${partner.uid}')">${item.ss.endsWith('A') ? '↓ Pair ' + partner.ss : '↑ Pair ' + partner.ss}</span>` : ''}
         ${s.location === 'home' && !showBand ? `<span class="pill clickable" onclick="toggleBandRow('${uid}')">+ Band</span>` : ''}
         ${vid.isSearch ? `<span class="pill amber">YT Search</span>` : ''}
         ${ex.partials && !s.deload ? `<span class="pill amber clickable" onclick="showToast('Final set: after full-ROM failure, add 3–5 controlled bottom-half stretch reps.')">🔥 Partials</span>` : ''}
@@ -1705,7 +1515,7 @@ function buildExerciseCardHTML(item, idx) {
 
       ${altEx ? `
         <div class="swap-bar">
-          <div class="swap-bar-text"><strong>${escapeHtml(swapLabel)}</strong> ${escapeHtml(altEx.name)}</div>
+          <div class="swap-bar-text"><strong>${swapLabel}</strong> ${altEx.name}</div>
           <button class="swap-btn" onclick="swapExercise('${uid}')">⇄ Swap</button>
         </div>
       ` : ''}
@@ -1719,7 +1529,7 @@ function buildExerciseCardHTML(item, idx) {
         </div>
       ` : ''}
 
-      ${cuesOpen ? `<div class="cues-box ${isCustom ? 'custom-cues' : ''}"><strong>${isCustom ? 'Custom Exercise Notes:' : 'C5–C7 / L5 Form Cues:'}</strong> ${escapeHtml(ex.cues || GENERIC_SPINE_CUES)}</div>` : ''}
+      ${cuesOpen ? `<div class="cues-box ${isCustom ? 'custom-cues' : ''}"><strong>${isCustom ? 'Custom Exercise Notes:' : 'C5–C7 / L5 Form Cues:'}</strong> ${ex.cues || GENERIC_SPINE_CUES}</div>` : ''}
 
       ${holdHtml}
 
@@ -1735,10 +1545,10 @@ function buildExerciseCardHTML(item, idx) {
       ${item.sets.map((st, sIdx) => `
         <div class="set-row ${st.done ? 'done' : ''}" id="setrow_${uid}_${sIdx}">
           <div class="set-num">${sIdx + 1}</div>
-          <div class="set-prev">${escapeHtml(formatPrevCell(prev, sIdx, isHold))}</div>
-          <input id="inp_${uid}_${sIdx}_kg" class="set-input" type="text" inputmode="decimal" autocomplete="off" value="${escapeAttr(st.kg)}" onfocus="handleSetFocus('${uid}',${sIdx},'kg',this)" oninput="handleSetInput('${uid}',${sIdx},'kg',this)" onblur="handleSetBlur('${uid}',${sIdx},'kg',this)" />
-          <input id="inp_${uid}_${sIdx}_reps" class="set-input" type="text" inputmode="numeric" autocomplete="off" value="${escapeAttr(st.reps)}" onfocus="handleSetFocus('${uid}',${sIdx},'reps',this)" oninput="handleSetInput('${uid}',${sIdx},'reps',this)" onblur="handleSetBlur('${uid}',${sIdx},'reps',this)" />
-          <input id="inp_${uid}_${sIdx}_rir" class="set-input" type="text" inputmode="numeric" autocomplete="off" value="${escapeAttr(st.rir)}" onfocus="handleSetFocus('${uid}',${sIdx},'rir',this)" oninput="handleSetInput('${uid}',${sIdx},'rir',this)" onblur="handleSetBlur('${uid}',${sIdx},'rir',this)" />
+          <div class="set-prev">${formatPrevCell(prev, sIdx, isHold)}</div>
+          <input id="inp_${uid}_${sIdx}_kg" class="set-input" type="text" inputmode="decimal" autocomplete="off" value="${st.kg}" onfocus="handleSetFocus('${uid}',${sIdx},'kg',this)" oninput="handleSetInput('${uid}',${sIdx},'kg',this)" onblur="handleSetBlur('${uid}',${sIdx},'kg',this)" />
+          <input id="inp_${uid}_${sIdx}_reps" class="set-input" type="text" inputmode="numeric" autocomplete="off" value="${st.reps}" onfocus="handleSetFocus('${uid}',${sIdx},'reps',this)" oninput="handleSetInput('${uid}',${sIdx},'reps',this)" onblur="handleSetBlur('${uid}',${sIdx},'reps',this)" />
+          <input id="inp_${uid}_${sIdx}_rir" class="set-input" type="text" inputmode="numeric" autocomplete="off" value="${st.rir}" onfocus="handleSetFocus('${uid}',${sIdx},'rir',this)" oninput="handleSetInput('${uid}',${sIdx},'rir',this)" onblur="handleSetBlur('${uid}',${sIdx},'rir',this)" />
           <button class="tick-btn ${st.done ? 'done' : ''}" onclick="toggleSetDone('${uid}',${sIdx})">✓</button>
         </div>
       `).join('')}
@@ -1748,7 +1558,7 @@ function buildExerciseCardHTML(item, idx) {
         <button class="btn btn-danger" onclick="removeSet('${uid}')">− Remove</button>
       </div>
 
-      <input class="note-input" type="text" placeholder="${isUni ? 'Note (log each set after both L + R sides)' : 'Quick note (e.g., seat pin #4, add 1 rep next week)'}" value="${escapeAttr(item.note || '')}" oninput="updateNote('${uid}', this.value)" />
+      <input class="note-input" type="text" placeholder="${isUni ? 'Note (log each set after both L + R sides)' : 'Quick note (e.g., seat pin #4, add 1 rep next week)'}" value="${escapeAttr(item.note || '')}" onchange="updateNote('${uid}', this.value)" />
     </div>
   `;
 }
@@ -1772,7 +1582,7 @@ function renderActiveSession() {
   const lm = getLocMeta(s.location);
   const locPill = `<span class="pill ${lm.badgeClass}">${lm.icon} ${lm.short} • ${lm.style}</span>`;
   const deloadPill = s.deload ? '<span class="pill purple">DELOAD</span>' : '';
-  document.getElementById('activeTitle').innerHTML = `${escapeHtml(s.dayTitle)} ${locPill} ${deloadPill}`;
+  document.getElementById('activeTitle').innerHTML = `${s.dayTitle} ${locPill} ${deloadPill}`;
   document.getElementById('activeDeloadNotice').classList.toggle('hidden', !s.deload || state.reorderMode);
   document.getElementById('btnToggleReorder').classList.toggle('active', state.reorderMode);
   document.getElementById('reorderBanner').classList.toggle('hidden', !state.reorderMode);
@@ -1784,15 +1594,15 @@ function renderActiveSession() {
   const container = document.getElementById('activeExercises');
   if (state.reorderMode) {
     container.innerHTML = s.exercises.map((item, idx) => {
-      const ex = getResolvedExercise(item);
+      const ex = getExerciseById(item.exId);
       const done = item.sets.filter(st => st.done).length;
       const prefix = item.ss ? `${item.ss}` : `${idx + 1}`;
       return `
         <div class="reorder-item" data-uid="${item.uid}">
           <div class="drag-handle" title="Drag to reorder">≡</div>
           <div class="reorder-info">
-            <div class="reorder-name">${escapeHtml(prefix + '. ' + ex.name)}</div>
-            <div class="reorder-sub">${done}/${item.sets.length} sets logged • ${escapeHtml(ex.muscles || ex.category)}</div>
+            <div class="reorder-name">${prefix}. ${ex.name}</div>
+            <div class="reorder-sub">${done}/${item.sets.length} sets logged • ${ex.muscles || ex.category}</div>
           </div>
           <div class="reorder-arrows">
             <button class="btn-icon" onclick="moveExercise('${item.uid}',-1)" ${idx === 0 ? 'disabled style="opacity:0.3;"' : ''}>↑</button>
@@ -1897,21 +1707,8 @@ function toggleBandRow(uid) {
   updateSingleCard(uid);
 }
 
-function escapeAttr(str) { return escapeHtml(str); }
-
-function positionKbdBar() {
-  const bar = document.getElementById('kbdDoneBar');
-  if (!bar || !bar.classList.contains('visible')) return;
-  if (window.visualViewport) {
-    const vv = window.visualViewport;
-    const h = bar.offsetHeight || 42;
-    bar.style.top = Math.max(8, Math.round(vv.offsetTop + vv.height - h - 10)) + 'px';
-    bar.style.bottom = 'auto';
-  }
-}
-if (window.visualViewport) {
-  window.visualViewport.addEventListener('resize', positionKbdBar);
-  window.visualViewport.addEventListener('scroll', positionKbdBar);
+function escapeAttr(str) {
+  return String(str).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;');
 }
 
 // ---- Safe Tap-to-Replace + Undo-Safe Cascade + Clamped RIR + Keyboard Done Bar ----
@@ -1935,8 +1732,6 @@ function handleSetFocus(uid, setIdx, field, el) {
   const lbl = field === 'kg' ? 'KG' : field === 'reps' ? 'REPS / SEC' : 'RIR (0–6)';
   document.getElementById('kbdBarLabel').textContent = `Set ${setIdx + 1} ${lbl}`;
   document.getElementById('kbdDoneBar').classList.add('visible');
-  setTimeout(positionKbdBar, 50);
-  setTimeout(positionKbdBar, 250);
 }
 
 function restoreDownstreamSnapshot(uid, field, el) {
@@ -1968,9 +1763,9 @@ function handleSetInput(uid, setIdx, field, el) {
     raw = raw.replace(/[^0-9]/g, '');
   }
 
-  // Clamp RIR strictly to 0–6 using the full parsed integer (so "10" clamps to 6, never 0)
+  // Clamp RIR strictly to 0–6 on input
   if (field === 'rir' && raw !== '') {
-    const clamped = Math.min(6, Math.max(0, parseInt(raw, 10)));
+    const clamped = Math.min(6, Math.max(0, Number(raw.slice(-1))));
     raw = String(clamped);
   }
 
@@ -1984,10 +1779,8 @@ function handleSetInput(uid, setIdx, field, el) {
     restoreDownstreamSnapshot(uid, field, el);
     return;
   }
-  // Wait for digits after a trailing decimal point before cascading to downstream sets
-  if (field === 'kg' && raw.endsWith('.')) return;
 
-  const num = Math.min(999, Number(raw));
+  const num = Number(raw);
   if (Number.isNaN(num)) return;
 
   item.sets[setIdx][field] = num;
@@ -2070,9 +1863,8 @@ function setExerciseBand(uid, band) {
 
 function swapExercise(uid) {
   const { item } = getDraftItemByUid(uid);
-  if (!item || !item.altExId || item.altExId === item.exId) return;
+  if (!item || !item.altExId) return;
   const newEx = getExerciseById(item.altExId);
-  if (!newEx) return;
   const doneCount = item.sets.filter(st => st.done).length;
 
   const doSwap = () => {
@@ -2084,9 +1876,7 @@ function swapExercise(uid) {
     delete holdTimers[uid];
 
     item.exId = newExId;
-    item.fallbackName = newEx.name;
     item.altExId = oldExId;
-    delete item.overrides;
     item.band = state.draft.location === 'bw' ? 'None' : (prev ? prev.band : (newEx.category === 'Band' ? 'Med' : 'None'));
     item.sets = buildSetsFromPrevious(newEx, prev, state.draft.deload);
     state.collapsedCards[uid] = false;
@@ -2120,21 +1910,20 @@ function toggleSetDone(uid, setIdx) {
 
   if (st.done) {
     // Auto-dismiss any lingering overtime banner, then start smart rest timer
-    const ex = getResolvedExercise(item);
-    const activePartner = hasActiveSupersetTransition(item);
-    const restSec = activePartner ? 30 : (ex.rest || 90);
-    startRestTimer(restSec, null, activePartner ? `Transition → ${activePartner.ss}` : 'Rest Timer');
+    const ex = getExerciseById(item.exId);
+    const partner = findSupersetPartner(item);
+    const isSupersetA = !!(item.ss && item.ss.endsWith('A') && partner);
+    const restSec = isSupersetA ? 30 : (ex.rest || 90);
+    startRestTimer(restSec, null, isSupersetA ? `Transition → ${partner.ss}` : 'Rest Timer');
   }
 
   const nowAllDone = item.sets.length > 0 && item.sets.every(s => s.done);
   if (!wasAllDone && nowAllDone) {
-    // Keep card open so notes can be logged without a jarring scroll jump; user can tap Collapse ▴ anytime
-    showToast(`${getResolvedExercise(item).name} complete! Tap Collapse ▴ when ready.`);
+    // Auto-collapse completed exercise so next exercise sits right at thumb level
+    state.collapsedCards[uid] = true;
+    showToast(`${getExerciseById(item.exId).name} complete! ✓`);
   }
   updateSingleCard(uid);
-  // Also refresh superset partner card so its Trans/Rest badge stays accurate
-  const partner = findSupersetPartner(item);
-  if (partner) updateSingleCard(partner.uid);
 }
 
 function addSet(uid) {
@@ -2150,25 +1939,9 @@ function addSet(uid) {
 function removeSet(uid) {
   const { item } = getDraftItemByUid(uid);
   if (!item || item.sets.length <= 1) return;
-  const last = item.sets[item.sets.length - 1];
-  const doRemove = () => {
-    item.sets.pop();
-    saveJSON(STORAGE_KEYS.draft, state.draft);
-    updateSingleCard(uid);
-    const partner = findSupersetPartner(item);
-    if (partner) updateSingleCard(partner.uid);
-  };
-  if (last.done) {
-    openConfirm({
-      title: 'Remove Completed Set?',
-      message: `Set ${item.sets.length} is already ticked done (${Number(last.kg) > 0 ? last.kg + ' kg' : 'BW'} × ${last.reps}). Remove it?`,
-      confirmText: 'Remove Set',
-      danger: true,
-      onConfirm: doRemove
-    });
-  } else {
-    doRemove();
-  }
+  item.sets.pop();
+  saveJSON(STORAGE_KEYS.draft, state.draft);
+  updateSingleCard(uid);
 }
 
 function updateNote(uid, val) {
@@ -2190,14 +1963,12 @@ function startRestTimer(seconds, customEndAt = null, label = 'Rest Timer') {
 
   restTimer.endAt = customEndAt || (Date.now() + seconds * 1000);
   restTimer.pausedSec = seconds;
-  restTimer.label = label || 'Rest Timer';
   restTimer.running = true;
   restTimer.overtime = false;
   restTimer.overtimeSince = null;
 
   if (state.draft) {
     state.draft.restEndAt = restTimer.endAt;
-    state.draft.restLabel = restTimer.label;
     saveJSON(STORAGE_KEYS.draft, state.draft);
   }
   bar.classList.add('visible');
@@ -2233,7 +2004,6 @@ function tickRestTimer() {
 
     if (state.draft) {
       state.draft.restEndAt = null;
-      state.draft.restLabel = null;
       saveJSON(STORAGE_KEYS.draft, state.draft);
     }
 
@@ -2244,7 +2014,7 @@ function tickRestTimer() {
     document.getElementById('restActiveBtns').classList.add('hidden');
     document.getElementById('restOvertimeBtns').classList.remove('hidden');
 
-    triggerTimerAlert();
+    playLoudAlarm();
     const msg = overdueSec >= 3 ? `Rest finished ${overdueSec}s ago — next set!` : 'Rest complete — next set!';
     showToast(msg, true);
   }
@@ -2257,9 +2027,8 @@ function stopRestTimer() {
   restTimer.overtimeSince = null;
   restTimer.endAt = null;
   restTimer.pausedSec = 0;
-  if (state.draft && (state.draft.restEndAt || state.draft.restLabel)) {
+  if (state.draft && state.draft.restEndAt) {
     state.draft.restEndAt = null;
-    state.draft.restLabel = null;
     saveJSON(STORAGE_KEYS.draft, state.draft);
   }
   const bar = document.getElementById('restBar');
@@ -2277,9 +2046,8 @@ function setHoldTarget(uid, sec) {
 function skipHoldPrep(uid) {
   const ht = holdTimers[uid];
   if (!ht || ht.phase !== 'prep') return;
-  const runSec = (ht.pausedSec > 0 && ht.pausedSec < ht.target) ? ht.pausedSec : ht.target;
   ht.phase = 'hold';
-  ht.endAt = Date.now() + runSec * 1000;
+  ht.endAt = Date.now() + ht.target * 1000;
   playShortBeep(1040, 0.16);
   updateSingleCard(uid);
 }
@@ -2298,9 +2066,8 @@ function tickHoldTimer(uid) {
       playShortBeep(660, 0.08);
     }
     if (diffMs <= 0) {
-      const runSec = (ht.pausedSec > 0 && ht.pausedSec < ht.target) ? ht.pausedSec : ht.target;
       ht.phase = 'hold';
-      ht.endAt = Date.now() + runSec * 1000;
+      ht.endAt = Date.now() + ht.target * 1000;
       playShortBeep(1080, 0.18);
       updateSingleCard(uid);
     }
@@ -2314,10 +2081,10 @@ function tickHoldTimer(uid) {
     ht.phase = 'idle';
     ht.endAt = null;
     ht.pausedSec = ht.target;
-    triggerTimerAlert();
+    playLoudAlarm();
 
     const { item } = getDraftItemByUid(uid);
-    const ex = item ? getResolvedExercise(item) : null;
+    const ex = item ? getExerciseById(item.exId) : null;
     const isUni = ex ? isUnilateralEx(ex) : false;
 
     if (isUni && ht.sideStep === 1) {
@@ -2346,24 +2113,19 @@ function toggleHoldTimer(uid) {
   unlockAudio();
   requestWakeLock();
   const { item } = getDraftItemByUid(uid);
-  const ex = item ? getResolvedExercise(item) : null;
+  const ex = item ? getExerciseById(item.exId) : null;
   const defSec = (ex && ex.holdPresets && ex.holdPresets[1]) || 30;
   const ht = holdTimers[uid] || { target: defSec, phase: 'idle', endAt: null, pausedSec: defSec, sideStep: 1, lastPrepSec: null, interval: null };
 
   if (ht.phase === 'prep' || ht.phase === 'hold') {
     clearInterval(ht.interval);
-    ht.pausedSec = ht.phase === 'hold'
-      ? Math.max(1, Math.ceil((ht.endAt - Date.now()) / 1000))
-      : ((ht.pausedSec > 0 && ht.pausedSec < ht.target) ? ht.pausedSec : ht.target);
+    ht.pausedSec = ht.phase === 'hold' ? Math.max(1, Math.ceil((ht.endAt - Date.now()) / 1000)) : ht.target;
     ht.phase = 'idle';
     ht.endAt = null;
     holdTimers[uid] = ht;
     updateSingleCard(uid);
     return;
   }
-
-  // Dismiss any active rest timer so it never fires mid-hold
-  if (restTimer.running || restTimer.overtime) stopRestTimer();
 
   // Start with crisp 3-second Get Ready prep countdown!
   ht.phase = 'prep';
@@ -2400,7 +2162,7 @@ function computeSessionPRs(session) {
   session.exercises.forEach(e => {
     const done = e.sets.filter(s => s.done);
     if (!done.length) return;
-    const ex = getResolvedExercise(e);
+    const ex = getExerciseById(e.exId);
     if (!ex) return;
 
     // Gather historical bests for this exact exercise (non-deload)
@@ -2433,13 +2195,12 @@ function computeSessionPRs(session) {
     });
 
     const isHold = !!ex.isHold;
-    const safeName = escapeHtml(ex.name);
     if (curKg > histKg && curKg > 0) {
-      prs.push(`🏆 <strong>${safeName}</strong>: New Best Load (${curKg} kg, prev ${histKg} kg)`);
+      prs.push(`🏆 <strong>${ex.name}</strong>: New Best Load (${curKg} kg, prev ${histKg} kg)`);
     } else if (curE1 > histE1 + 0.5 && curE1 > 0) {
-      prs.push(`🏆 <strong>${safeName}</strong>: New Est. 1RM (${Math.round(curE1)} kg, prev ${Math.round(histE1)} kg)`);
+      prs.push(`🏆 <strong>${ex.name}</strong>: New Est. 1RM (${Math.round(curE1)} kg, prev ${Math.round(histE1)} kg)`);
     } else if (curReps > histReps) {
-      prs.push(`🏆 <strong>${safeName}</strong>: New Best ${isHold ? 'Hold' : 'Reps'} (${curReps}${isHold ? 's' : ''}, prev ${histReps}${isHold ? 's' : ''})`);
+      prs.push(`🏆 <strong>${ex.name}</strong>: New Best ${isHold ? 'Hold' : 'Reps'} (${curReps}${isHold ? 's' : ''}, prev ${histReps}${isHold ? 's' : ''})`);
     }
   });
   return prs;
@@ -2491,12 +2252,12 @@ function commitFinishSession() {
   const durationSec = Math.floor((Date.now() - s.startedAt) / 1000);
   let totalVolume = 0, totalReps = 0;
   const snapshotExercises = s.exercises.map(e => {
-    const ex = getResolvedExercise(e);
+    const ex = getExerciseById(e.exId);
     e.sets.filter(st => st.done).forEach(st => {
       totalVolume += (Number(st.kg) || 0) * (Number(st.reps) || 0);
       totalReps += (Number(st.reps) || 0);
     });
-    return { exId: e.exId, name: ex ? ex.name : (e.fallbackName || e.exId), category: ex ? ex.category : '', isHold: !!(ex && ex.isHold), band: e.band || 'None', note: e.note || '', sets: e.sets };
+    return { exId: e.exId, name: ex ? ex.name : e.exId, category: ex ? ex.category : '', isHold: !!(ex && ex.isHold), band: e.band || 'None', note: e.note || '', sets: e.sets };
   });
 
   state.history.push({
@@ -2532,7 +2293,7 @@ function openEditModal(uid, isNew = false) {
   const presetSel = document.getElementById('editPreset');
   const sortedIds = Object.keys(all).sort((a, b) => all[a].name.localeCompare(all[b].name));
   presetSel.innerHTML = '<option value="">— Free-Type Custom Exercise —</option>' +
-    sortedIds.map(id => `<option value="${escapeAttr(id)}">${getEnvIcon(all[id])} ${escapeHtml(all[id].name)}</option>`).join('');
+    sortedIds.map(id => `<option value="${id}">${getEnvIcon(all[id])} ${all[id].name}</option>`).join('');
 
   document.getElementById('customChangeNotice').classList.add('hidden');
 
@@ -2551,7 +2312,7 @@ function openEditModal(uid, isNew = false) {
   } else {
     const { item } = getDraftItemByUid(uid);
     if (!item) return;
-    const ex = getResolvedExercise(item);
+    const ex = getExerciseById(item.exId);
     state.editContext = { uid, isNew: false, origName: ex.name, origVideo: ex.video || '', origCues: ex.cues || '', staleCleared: false };
     document.getElementById('editModalTitle').textContent = 'Free-Edit / Swap Exercise';
     document.getElementById('editName').value = ex.name;
@@ -2569,15 +2330,10 @@ function openEditModal(uid, isNew = false) {
 
 function handleNameTyping() {
   const ctx = state.editContext;
-  if (!ctx || ctx.isNew) return;
+  if (!ctx || ctx.isNew || ctx.staleCleared) return;
   const typed = document.getElementById('editName').value.trim();
-  const presetEl = document.getElementById('editPreset');
-  if (presetEl.value) {
-    const pEx = getExerciseById(presetEl.value);
-    if (pEx && pEx.name.toLowerCase() === typed.toLowerCase()) return;
-    presetEl.value = '';
-  }
-  if (!ctx.staleCleared && typed.toLowerCase() !== ctx.origName.toLowerCase()) {
+  if (document.getElementById('editPreset').value) return;
+  if (typed.toLowerCase() !== ctx.origName.toLowerCase()) {
     const vidEl = document.getElementById('editVideo');
     const cuesEl = document.getElementById('editCues');
     if (vidEl.value.trim() === ctx.origVideo.trim()) vidEl.value = '';
@@ -2616,87 +2372,47 @@ function saveExerciseEdit() {
   const presetId = document.getElementById('editPreset').value;
   const equip = document.getElementById('editEquip').value.trim();
   const repRange = document.getElementById('editRepRange').value.trim() || '10-15';
-  const rest = Math.min(300, Math.max(15, Number(document.getElementById('editRest').value) || 75));
-  const rawVideo = document.getElementById('editVideo').value.trim();
-  const video = rawVideo ? safeHttpUrl(rawVideo) : '';
-  if (rawVideo && !video) { showToast('Please enter a valid http/https YouTube URL'); return; }
+  const rest = Number(document.getElementById('editRest').value) || 75;
+  const video = document.getElementById('editVideo').value.trim();
   const cues = document.getElementById('editCues').value.trim() || GENERIC_SPINE_CUES;
   const saveDefault = document.getElementById('editSaveDefault').checked;
 
   const existing = ctx.isNew ? null : getDraftItemByUid(ctx.uid).item;
-  const existingEx = existing ? getResolvedExercise(existing) : null;
   let targetId;
   if (presetId && getExerciseById(presetId) && getExerciseById(presetId).name === name) {
     targetId = presetId;
-  } else if (existing && existingEx && existingEx.name === name) {
+  } else if (existing && getExerciseById(existing.exId).name === name) {
     targetId = existing.exId;
   } else {
     targetId = slugifyId(name);
   }
 
-  const knownEx = getExerciseById(targetId);
-  const isNewCustomId = !knownEx;
-  const fieldPatch = { equip, repRange, rest, video, cues };
+  const base = getExerciseById(targetId) || {
+    id: targetId, env: state.draft.location, category: 'Custom', muscles: 'Custom',
+    defaultSets: 3, defaultReps: 12, defaultKg: state.draft.location === 'bw' ? 0 : 10
+  };
 
-  // Avoid silent global overwrite of built-in exercises unless user explicitly saves as default or creates a new custom exercise
-  let resolvedForSets;
-  if (isNewCustomId || saveDefault || ctx.isNew) {
-    const base = knownEx || {
-      id: targetId, env: state.draft.location, category: 'Custom', muscles: 'Custom',
-      defaultSets: 3, defaultReps: 12, defaultKg: state.draft.location === 'bw' ? 0 : 10
-    };
-    const isModifiedFromBase = isNewCustomId ||
-      equip !== (base.equip || '') || repRange !== (base.repRange || '10-15') ||
-      rest !== (base.rest || 75) || video !== (base.video || '') || cues !== (base.cues || '');
-    if (isNewCustomId || (saveDefault && isModifiedFromBase)) {
-      state.customEx[targetId] = Object.assign({}, base, { id: targetId, name }, fieldPatch);
-      saveJSON(STORAGE_KEYS.customEx, state.customEx);
-      resolvedForSets = state.customEx[targetId];
-    } else {
-      resolvedForSets = Object.assign({}, base, fieldPatch);
-    }
-  } else {
-    resolvedForSets = Object.assign({}, knownEx, fieldPatch);
-  }
+  state.customEx[targetId] = Object.assign({}, base, { id: targetId, name, equip, repRange, rest, video, cues });
+  saveJSON(STORAGE_KEYS.customEx, state.customEx);
 
   const prev = getPreviousForExercise(targetId, !state.draft.deload);
 
   if (ctx.isNew) {
     const newItem = {
-      uid: makeUid(), slotId: null, exId: targetId, fallbackName: name, altExId: null, ss: null, band: 'None', note: '',
-      overrides: (!isNewCustomId && !saveDefault) ? fieldPatch : undefined,
-      sets: buildSetsFromPrevious(resolvedForSets, prev, state.draft.deload)
+      uid: makeUid(), slotId: null, exId: targetId, altExId: null, ss: null, band: 'None', note: '',
+      sets: buildSetsFromPrevious(state.customEx[targetId], prev, state.draft.deload)
     };
     state.draft.exercises.push(newItem);
     saveJSON(STORAGE_KEYS.draft, state.draft);
     closeModal('editModal');
     renderActiveSession();
   } else if (existing) {
-    const oldExId = existing.exId;
-    const changedId = oldExId !== targetId;
+    const changedId = existing.exId !== targetId;
     existing.exId = targetId;
-    existing.fallbackName = name;
-
     if (changedId) {
-      // Clear any running hold timer from the replaced exercise
-      if (holdTimers[existing.uid] && holdTimers[existing.uid].interval) clearInterval(holdTimers[existing.uid].interval);
-      delete holdTimers[existing.uid];
-
-      // Prevent self-swap collision (exId === altExId)
-      if (existing.altExId === targetId) {
-        existing.altExId = (oldExId && oldExId !== targetId) ? oldExId : null;
-      }
-
-      existing.sets = buildSetsFromPrevious(resolvedForSets, prev, state.draft.deload);
+      existing.sets = buildSetsFromPrevious(state.customEx[targetId], prev, state.draft.deload);
       state.collapsedCards[existing.uid] = false;
     }
-
-    if (!isNewCustomId && !saveDefault) {
-      existing.overrides = fieldPatch;
-    } else {
-      delete existing.overrides;
-    }
-
     if (saveDefault && existing.slotId) {
       state.slotOverrides[`${state.draft.dayId}_${existing.slotId}_${state.draft.location}`] = targetId;
       saveJSON(STORAGE_KEYS.slotOverrides, state.slotOverrides);
@@ -2750,9 +2466,9 @@ function renderHistory() {
       : `<span class="pill">${h.totalReps || 0} total reps/s</span>`;
     return `
       <div class="hist-card">
-        <div class="hist-head" onclick="toggleHist('${escapeAttr(h.id)}')">
+        <div class="hist-head" onclick="toggleHist('${h.id}')">
           <div>
-            <div style="font-size:15px;font-weight:700;">${escapeHtml(h.dayTitle)}</div>
+            <div style="font-size:15px;font-weight:700;">${h.dayTitle}</div>
             <div style="font-size:12px;color:var(--text-muted);margin-top:2px;">${fmtDate(h.finishedAt)} • ${fmtMMSS(h.durationSec)} • ${h.completedSets} sets</div>
             <div class="pill-row">${locBadge}${deloadBadge}${volPill}</div>
           </div>
@@ -2761,21 +2477,21 @@ function renderHistory() {
         ${isOpen ? `
           <div class="hist-detail">
             ${h.exercises.map(ex => {
-              const done = (ex.sets || []).filter(s => s.done);
+              const done = ex.sets.filter(s => s.done);
               if (!done.length) return '';
               const bandTxt = ex.band && ex.band !== 'None' ? ` (+${ex.band} band)` : '';
               const u = ex.isHold ? 's' : '';
               return `
                 <div style="margin-bottom:8px;">
-                  <div style="font-weight:700;color:var(--text);">${escapeHtml(ex.name + bandTxt)}</div>
+                  <div style="font-weight:700;color:var(--text);">${ex.name}${bandTxt}</div>
                   <div style="color:var(--text-muted);font-size:12px;">${done.map((st, i) => `S${i+1}: ${Number(st.kg)>0 ? st.kg+'kg' : 'BW'} × ${st.reps}${u} (RIR ${st.rir})`).join(' · ')}</div>
-                  ${ex.note ? `<div style="font-size:11.5px;color:var(--blue);margin-top:2px;">Note: ${escapeHtml(ex.note)}</div>` : ''}
+                  ${ex.note ? `<div style="font-size:11.5px;color:var(--blue);margin-top:2px;">Note: ${ex.note}</div>` : ''}
                 </div>
               `;
             }).join('')}
             <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:8px;">
-              <button class="btn btn-sm" onclick="openEditHistory('${escapeAttr(h.id)}')">✎ Edit</button>
-              <button class="btn btn-danger btn-sm" onclick="deleteHist('${escapeAttr(h.id)}')">Delete</button>
+              <button class="btn btn-sm" onclick="openEditHistory('${h.id}')">✎ Edit</button>
+              <button class="btn btn-danger btn-sm" onclick="deleteHist('${h.id}')">Delete</button>
             </div>
           </div>
         ` : ''}
@@ -2814,12 +2530,12 @@ function openEditHistory(id) {
 function renderEditHistoryBody() {
   const h = state.editingHistDraft;
   if (!h) return;
-  const blocks = h.exercises.map((ex, eIdx) => {
-    const doneIndices = (ex.sets || []).map((s, i) => s.done ? i : -1).filter(i => i >= 0);
+  document.getElementById('editHistBody').innerHTML = h.exercises.map((ex, eIdx) => {
+    const doneIndices = ex.sets.map((s, i) => s.done ? i : -1).filter(i => i >= 0);
     if (!doneIndices.length) return '';
     return `
       <div class="hist-edit-ex">
-        <div style="font-size:13px;font-weight:700;margin-bottom:4px;">${escapeHtml(ex.name)}</div>
+        <div style="font-size:13px;font-weight:700;margin-bottom:4px;">${ex.name}</div>
         <div class="hist-edit-row" style="font-size:10px;color:var(--text-dim);text-align:center;font-weight:700;">
           <div>#</div><div>KG</div><div>${ex.isHold ? 'SEC' : 'REPS'}</div><div>RIR</div><div></div>
         </div>
@@ -2828,25 +2544,20 @@ function renderEditHistoryBody() {
           return `
             <div class="hist-edit-row">
               <div style="text-align:center;font-size:12px;color:var(--text-muted);">${num + 1}</div>
-              <input type="number" step="0.5" inputmode="decimal" value="${escapeAttr(st.kg)}" oninput="updateHistSet(${eIdx},${sIdx},'kg',this.value)" />
-              <input type="number" inputmode="numeric" value="${escapeAttr(st.reps)}" oninput="updateHistSet(${eIdx},${sIdx},'reps',this.value)" />
-              <input type="number" min="0" max="6" inputmode="numeric" value="${escapeAttr(st.rir)}" oninput="updateHistSet(${eIdx},${sIdx},'rir',this.value)" />
-              <button class="btn-icon" style="color:var(--danger);font-size:15px;" onclick="removeHistSet(${eIdx},${sIdx})" title="Remove set">×</button>
+              <input type="number" step="0.5" value="${st.kg}" onchange="updateHistSet(${eIdx},${sIdx},'kg',this.value)" />
+              <input type="number" value="${st.reps}" onchange="updateHistSet(${eIdx},${sIdx},'reps',this.value)" />
+              <input type="number" min="0" max="6" value="${st.rir}" onchange="updateHistSet(${eIdx},${sIdx},'rir',this.value)" />
+              <button class="btn-icon" style="width:28px;height:28px;color:var(--danger);font-size:13px;" onclick="removeHistSet(${eIdx},${sIdx})" title="Remove set">×</button>
             </div>
           `;
         }).join('')}
-        <input class="note-input" style="margin-top:6px;font-size:16px;padding:7px 9px;" placeholder="Session note" value="${escapeAttr(ex.note || '')}" oninput="updateHistNote(${eIdx},this.value)" />
+        <input class="note-input" style="margin-top:6px;font-size:14px;padding:6px 8px;" placeholder="Session note" value="${escapeAttr(ex.note || '')}" onchange="updateHistNote(${eIdx},this.value)" />
       </div>
     `;
-  }).filter(Boolean);
-
-  document.getElementById('editHistBody').innerHTML = blocks.length
-    ? blocks.join('')
-    : `<div class="helper-banner">All sets have been removed from this session. Tap <strong>Save Changes</strong> to delete this empty session, or <strong>Cancel</strong> to restore it.</div>`;
+  }).join('');
 }
 
 function updateHistSet(eIdx, sIdx, field, val) {
-  if (val === '' || val === '-') return;
   let num = Number(val);
   if (Number.isNaN(num) || num < 0) num = 0;
   if (field === 'rir') num = Math.min(6, Math.max(0, Math.round(num)));
@@ -2865,30 +2576,12 @@ function saveHistoryEdit() {
   if (!h) return;
   let completedSets = 0, totalVolume = 0, totalReps = 0;
   h.exercises.forEach(ex => {
-    (ex.sets || []).filter(s => s.done).forEach(st => {
+    ex.sets.filter(s => s.done).forEach(st => {
       completedSets++;
       totalVolume += (Number(st.kg) || 0) * (Number(st.reps) || 0);
       totalReps += (Number(st.reps) || 0);
     });
   });
-
-  if (completedSets === 0) {
-    openConfirm({
-      title: 'Delete Empty Session?',
-      message: 'This session has 0 completed sets left. Delete it from your workout history instead of saving an empty entry?',
-      confirmText: 'Delete Session',
-      danger: true,
-      onConfirm: () => {
-        state.history = state.history.filter(x => x.id !== state.editingHistId);
-        saveJSON(STORAGE_KEYS.history, state.history);
-        closeModal('editHistModal');
-        renderHistory();
-        showToast('Empty session deleted');
-      }
-    });
-    return;
-  }
-
   h.completedSets = completedSets;
   h.totalVolume = Math.round(totalVolume);
   h.totalReps = totalReps;
@@ -2927,29 +2620,20 @@ function renderBackupAgePill() {
 
 function renderProgress() {
   renderBackupAgePill();
-  const all = Object.assign({}, getAllExercises());
-  // Also include custom exercises that exist only in saved history (e.g. after Reset Edits or import)
-  state.history.forEach(h => {
-    (h.exercises || []).forEach(e => {
-      if (e.exId && !all[e.exId] && (e.sets || []).some(s => s.done)) {
-        all[e.exId] = { id: e.exId, name: e.name || e.exId, env: h.location || 'all', category: e.category || 'Custom', isHold: !!e.isHold };
-      }
-    });
-  });
-
+  const all = getAllExercises();
   const ids = Object.keys(all).filter(id => exerciseMatchesEnv(all[id], state.progEnv))
     .sort((a, b) => all[a].name.localeCompare(all[b].name));
 
   const sel = document.getElementById('progExerciseSelect');
   const prevChoice = sel.value;
   sel.innerHTML = ids.map(id => {
-    const count = state.history.filter(h => (h.exercises || []).some(e => e.exId === id && (e.sets || []).some(s => s.done))).length;
-    return `<option value="${escapeAttr(id)}">${getEnvIcon(all[id])} ${escapeHtml(all[id].name)}${count ? ` (${count})` : ''}</option>`;
+    const count = state.history.filter(h => h.exercises.some(e => e.exId === id && e.sets.some(s => s.done))).length;
+    return `<option value="${id}">${getEnvIcon(all[id])} ${all[id].name}${count ? ` (${count})` : ''}</option>`;
   }).join('');
 
   if (prevChoice && ids.includes(prevChoice)) sel.value = prevChoice;
   else {
-    const withData = ids.find(id => state.history.some(h => (h.exercises || []).some(e => e.exId === id && (e.sets || []).some(s => s.done))));
+    const withData = ids.find(id => state.history.some(h => h.exercises.some(e => e.exId === id && e.sets.some(s => s.done))));
     if (withData) sel.value = withData;
   }
   renderProgressChart();
@@ -2982,7 +2666,7 @@ function renderProgressChart() {
       if (sessMaxReps > bestReps) bestReps = sessMaxReps;
       if (sessE1RM > bestE1RM) bestE1RM = sessE1RM;
     }
-    rawPoints.push({ date: fmtShortDate(h.finishedAt), maxKg: sessMaxKg, maxReps: sessMaxReps, deload: !!h.deload });
+    rawPoints.push({ date: fmtDate(h.finishedAt), maxKg: sessMaxKg, maxReps: sessMaxReps, deload: !!h.deload });
   });
 
   const displayMetric = (metric === 'weight' && rawPoints.length > 0 && bestKg === 0 && rawPoints.every(p => p.maxKg === 0)) ? 'reps' : metric;
@@ -3006,51 +2690,38 @@ function renderProgressChart() {
   }
 
   const points = rawPoints.map(p => ({ date: p.date, val: displayMetric === 'weight' ? p.maxKg : p.maxReps, deload: p.deload }));
-  const W = 420, H = 172, padL = 38, padR = 20, padT = 20, padB = 28;
+  const W = 420, H = 165, padL = 34, padR = 16, padT = 18, padB = 26;
   const vals = points.map(p => p.val);
   const minV = Math.min(...vals), maxV = Math.max(...vals);
-  const span = Math.max(0.5, maxV - minV);
-  const yMin = Math.max(0, minV - span * 0.18), yMax = maxV + span * 0.18;
-  const fmtTick = (v) => {
-    const r = Math.round(v * 10) / 10;
-    return Number.isInteger(r) ? String(r) : r.toFixed(1);
-  };
+  const span = Math.max(1, maxV - minV);
+  const yMin = Math.max(0, minV - span * 0.15), yMax = maxV + span * 0.15;
 
   const coords = points.map((p, i) => ({
     x: points.length === 1 ? W / 2 : padL + (i / (points.length - 1)) * (W - padL - padR),
     y: padT + (1 - (p.val - yMin) / Math.max(0.01, yMax - yMin)) * (H - padT - padB),
-    idx: i,
     ...p
   }));
-
-  const labelStep = points.length <= 6 ? 1 : Math.ceil(points.length / 5);
-  const showLabel = (i) => i === 0 || i === points.length - 1 || (i % labelStep === 0 && (points.length - 1 - i) >= Math.ceil(labelStep / 2));
-  const hasDeloadPts = points.some(p => p.deload);
 
   const polyline = coords.map(c => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(' ');
   chartEl.innerHTML = `
     <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;">
       <line x1="${padL}" y1="${padT}" x2="${W-padR}" y2="${padT}" stroke="rgba(148,163,184,0.12)" />
       <line x1="${padL}" y1="${H-padB}" x2="${W-padR}" y2="${H-padB}" stroke="rgba(148,163,184,0.2)" />
-      <text x="${padL-6}" y="${padT+4}" fill="#64748b" font-size="10" text-anchor="end">${fmtTick(yMax)}</text>
-      <text x="${padL-6}" y="${H-padB}" fill="#64748b" font-size="10" text-anchor="end">${fmtTick(yMin)}</text>
+      <text x="${padL-6}" y="${padT+4}" fill="#64748b" font-size="10" text-anchor="end">${Math.round(yMax)}</text>
+      <text x="${padL-6}" y="${H-padB}" fill="#64748b" font-size="10" text-anchor="end">${Math.round(yMin)}</text>
       ${coords.length > 1 ? `<polyline fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${polyline}" />` : ''}
       ${coords.map(c => `
         <circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="4.5" fill="${c.deload ? '#a78bfa' : '#38bdf8'}" stroke="#0b0f17" stroke-width="1.5" />
-        ${showLabel(c.idx) ? `<text x="${c.x.toFixed(1)}" y="${(c.y - 8).toFixed(1)}" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">${c.val}${isHold && displayMetric === 'reps' ? 's' : ''}</text>` : ''}
-        ${showLabel(c.idx) ? `<text x="${c.x.toFixed(1)}" y="${H-8}" fill="#94a3b8" font-size="9" text-anchor="middle">${escapeHtml(c.date)}</text>` : ''}
+        <text x="${c.x.toFixed(1)}" y="${(c.y - 8).toFixed(1)}" fill="#e2e8f0" font-size="10" font-weight="700" text-anchor="middle">${c.val}${isHold && displayMetric === 'reps' ? 's' : ''}</text>
+        <text x="${c.x.toFixed(1)}" y="${H-8}" fill="#94a3b8" font-size="9" text-anchor="middle">${c.date.split(',')[0]}</text>
       `).join('')}
     </svg>
-    <div class="chart-legend">
-      <span><span class="chart-legend-dot" style="background:#38bdf8;"></span>Working</span>
-      <span style="opacity:${hasDeloadPts ? '1' : '0.75'};"><span class="chart-legend-dot" style="background:#a78bfa;"></span>Deload</span>
-    </div>
   `;
 }
 
 // iOS PWA-Friendly Export via Native Share Sheet (with Blob fallback)
 async function exportBackupJson() {
-  const payload = { version: 2.5, exportedAt: new Date().toISOString(), history: state.history, customEx: state.customEx, slotOverrides: state.slotOverrides, prefs: state.prefs };
+  const payload = { version: 2.4, exportedAt: new Date().toISOString(), history: state.history, customEx: state.customEx, slotOverrides: state.slotOverrides, prefs: state.prefs };
   const jsonStr = JSON.stringify(payload, null, 2);
   const filename = `spinesafe-backup-${new Date().toISOString().slice(0,10)}.json`;
 
@@ -3085,19 +2756,12 @@ function switchTab(tab) {
   ['workout', 'history', 'progress'].forEach(t => document.getElementById(`tab-${t}`).classList.toggle('hidden', t !== tab));
   document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
   if (tab === 'workout') {
-    const activeVisible = !!(state.draft && !document.getElementById('workout-active').classList.contains('hidden'));
-    document.body.classList.toggle('in-session', activeVisible);
-    document.getElementById('mainTopbar').classList.toggle('hidden', activeVisible);
-    if (activeVisible) renderActiveSession();
+    if (state.draft && !document.getElementById('workout-active').classList.contains('hidden')) renderActiveSession();
     else renderHome();
   } else if (tab === 'history') {
-    document.body.classList.remove('in-session');
-    document.getElementById('mainTopbar').classList.remove('hidden');
-    renderHistory();
+    document.getElementById('mainTopbar').classList.remove('hidden'); renderHistory();
   } else if (tab === 'progress') {
-    document.body.classList.remove('in-session');
-    document.getElementById('mainTopbar').classList.remove('hidden');
-    renderProgress();
+    document.getElementById('mainTopbar').classList.remove('hidden'); renderProgress();
   }
 }
 
@@ -3121,9 +2785,13 @@ document.getElementById('deloadToggle').addEventListener('change', (e) => {
   showToast(state.prefs.deload ? 'Deload Week Mode ON' : 'Normal Training Mode');
 });
 
-document.getElementById('btnTestAlarm').addEventListener('click', cycleSoundMode);
-document.getElementById('btnSessionSound').addEventListener('click', cycleSoundMode);
-document.getElementById('btnMinimizeSession').addEventListener('click', minimizeActiveWorkout);
+document.getElementById('btnTestAlarm').addEventListener('click', () => {
+  showToast('Audio disabled', true);
+});
+document.getElementById('btnSessionSound').addEventListener('click', () => {
+  state.prefs.soundOn = !state.prefs.soundOn; saveJSON(STORAGE_KEYS.prefs, state.prefs); updateSoundIcons();
+  showToast(state.prefs.soundOn ? 'Timer alert ON (silent)' : 'Timer alert muted');
+});
 
 document.getElementById('btnToggleReorder').addEventListener('click', toggleReorderMode);
 document.getElementById('btnDoneReorder').addEventListener('click', toggleReorderMode);
@@ -3209,7 +2877,7 @@ document.getElementById('restPause').addEventListener('click', () => {
     if (state.draft) { state.draft.restEndAt = null; saveJSON(STORAGE_KEYS.draft, state.draft); }
     document.getElementById('restPause').textContent = 'Resume';
   } else if (restTimer.pausedSec > 0) {
-    startRestTimer(restTimer.pausedSec, null, restTimer.label || 'Rest Timer');
+    startRestTimer(restTimer.pausedSec);
   }
 });
 document.getElementById('restSkip').addEventListener('click', stopRestTimer);
@@ -3243,39 +2911,14 @@ document.getElementById('importFileInput').addEventListener('change', (e) => {
   reader.onload = () => {
     try {
       const data = JSON.parse(reader.result);
-      if (!data || typeof data !== 'object' || Array.isArray(data)) throw new Error('bad root');
-      const hasValidKey = Array.isArray(data.history) || (data.customEx && typeof data.customEx === 'object') || (data.slotOverrides && typeof data.slotOverrides === 'object') || (data.prefs && typeof data.prefs === 'object');
-      if (!hasValidKey) throw new Error('missing keys');
-      if (Array.isArray(data.history) && !data.history.every(h => h && typeof h === 'object' && Array.isArray(h.exercises))) {
-        throw new Error('invalid history schema');
-      }
-
-      const incomingCount = Array.isArray(data.history) ? data.history.length : state.history.length;
-      const draftWarn = state.draft ? ' Note: your currently active workout draft will stay open.' : '';
-      openConfirm({
-        title: 'Restore Backup JSON?',
-        message: `This will replace your current history (${state.history.length} sessions), custom exercises, and preferences with the backup (${incomingCount} sessions).${draftWarn}`,
-        confirmText: 'Overwrite & Restore',
-        danger: true,
-        onConfirm: () => {
-          if (Array.isArray(data.history)) state.history = data.history;
-          if (data.customEx && typeof data.customEx === 'object' && !Array.isArray(data.customEx)) state.customEx = data.customEx;
-          if (data.slotOverrides && typeof data.slotOverrides === 'object' && !Array.isArray(data.slotOverrides)) state.slotOverrides = data.slotOverrides;
-          if (data.prefs && typeof data.prefs === 'object' && !Array.isArray(data.prefs)) {
-            state.prefs = Object.assign(state.prefs, data.prefs);
-            if (!state.prefs.soundMode) state.prefs.soundMode = state.prefs.soundOn === false ? 'mute' : 'tone';
-          }
-          saveJSON(STORAGE_KEYS.history, state.history);
-          saveJSON(STORAGE_KEYS.customEx, state.customEx);
-          saveJSON(STORAGE_KEYS.slotOverrides, state.slotOverrides);
-          saveJSON(STORAGE_KEYS.prefs, state.prefs);
-          updateSoundIcons();
-          renderHome();
-          renderProgress();
-          showToast('Backup restored ✓');
-        }
-      });
-    } catch (err) { showToast('Invalid backup file', true); }
+      if (Array.isArray(data.history)) state.history = data.history;
+      if (data.customEx) state.customEx = data.customEx;
+      if (data.slotOverrides) state.slotOverrides = data.slotOverrides;
+      if (data.prefs) state.prefs = Object.assign(state.prefs, data.prefs);
+      saveJSON(STORAGE_KEYS.history, state.history); saveJSON(STORAGE_KEYS.customEx, state.customEx);
+      saveJSON(STORAGE_KEYS.slotOverrides, state.slotOverrides); saveJSON(STORAGE_KEYS.prefs, state.prefs);
+      renderHome(); renderProgress(); showToast('Backup restored ✓');
+    } catch (err) { showToast('Invalid backup file'); }
   };
   reader.readAsText(file); e.target.value = '';
 });
@@ -3286,17 +2929,9 @@ document.getElementById('btnResetCustom').addEventListener('click', () => {
     confirmText: 'Reset Edits',
     danger: true,
     onConfirm: () => {
-      // Preserve names of any custom exercises currently referenced in an active workout draft
-      if (state.draft && Array.isArray(state.draft.exercises)) {
-        state.draft.exercises.forEach(item => {
-          const cur = getResolvedExercise(item);
-          if (cur && !item.fallbackName) item.fallbackName = cur.name;
-        });
-        saveJSON(STORAGE_KEYS.draft, state.draft);
-      }
       state.customEx = {}; state.slotOverrides = {};
       saveJSON(STORAGE_KEYS.customEx, {}); saveJSON(STORAGE_KEYS.slotOverrides, {});
-      showToast('Custom edits reset'); renderHome(); renderProgress();
+      showToast('Custom edits reset'); renderHome();
     }
   });
 });
